@@ -1,0 +1,562 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "pascal",
+    "repo_name": "pascal",
+    "title": "Blaise Pascal",
+    "base_url": "https://geometor.github.io/pascal",
+    "github_url": "https://github.com/geometor/pascal",
+    "emblem": "https://geometor.github.io/pascal/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/pascal/about/",
+      "description": "the French mathematician and philosopher whose 1640 broadside Essay pour les Coniques unveiled the Mystic Hexagram theorem for any conic section",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/pascal/bibliography.html",
+      "description": "Primary editions, foundational treatises, and scholarly literature on Blaise Pascal’s Essay pour les Coniques (1640) and the projective geometry of the Hexagrammum Mysticum.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-pascal-1640",
+        "cite-desargues-1639",
+        "cite-apollonius-conics",
+        "cite-pappus-synagoge",
+        "cite-steiner-1832",
+        "cite-pluecker-1830",
+        "cite-kirkman-1850",
+        "cite-chasles-1865",
+        "cite-smith-1929"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/pascal/changelog.html",
+      "description": "Initialize geometor.pascal (codex archetype): the French mathematician and philosopher whose 1640 broadside Essay pour les Coniques unveiled the Mystic Hexagram theorem for any conic section.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/pascal/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/pascal/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/pascal/demos/",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "essay_coniques_1640/essay-coniques/fr": {
+      "id": "essay_coniques_1640/essay-coniques/fr",
+      "docname": "essay_coniques_1640/essay-coniques/fr",
+      "type": "section",
+      "title": "Essay pour les Coniques (Texte Original)",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/fr.html",
+      "description": "Quand plusieurs lignes droites se rencontrent en un même point, ou sont entr’elles parallèles, toutes ces lignes sont dites de mesme ordre, ou de mesme ordonnance, & la totalité de ces lignes est appellée un ordre de lignes, ou une…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
+      "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "labels": [
+        "essay-coniques-fr"
+      ]
+    },
+    "essay_coniques_1640/essay-coniques/index": {
+      "id": "essay_coniques_1640/essay-coniques/index",
+      "docname": "essay_coniques_1640/essay-coniques/index",
+      "type": "section",
+      "title": "Essay on Conics (English Translation)",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/",
+      "description": "When several straight lines meet at the same point, or are parallel to each other, all these lines are said to be of the same order or of the same ordonnance, and the totality of these lines is termed an order of lines, or an ordonnance…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
+      "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "labels": [
+        "essay-coniques-en"
+      ]
+    },
+    "essay_coniques_1640/essay-coniques/notes": {
+      "id": "essay_coniques_1640/essay-coniques/notes",
+      "docname": "essay_coniques_1640/essay-coniques/notes",
+      "type": "section",
+      "title": "Scholarly Notes & Historical Context",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/notes.html",
+      "description": "In February 1640, sixteen-year-old Blaise Pascal printed approximately fifty copies of a single large folio sheet titled ESSAY POUR LES CONIQUES. Par B. P. in Paris. Only two original exemplars are known to survive today: one preserved in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
+      "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "labels": [
+        "essay-coniques-notes"
+      ]
+    },
+    "essay_coniques_1640/essay-coniques/summary": {
+      "id": "essay_coniques_1640/essay-coniques/summary",
+      "docname": "essay_coniques_1640/essay-coniques/summary",
+      "type": "section",
+      "title": "Mathematical Summary & Symbolic Architecture",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/summary.html",
+      "description": "Thirteen centuries after Pappus of Alexandria proved his Hexagon Lemma (Synagoge VII.139) for six points distributed along two straight lines a and b, sixteen-year-old Blaise Pascal published a single printed broadsheet in February…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
+      "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "labels": [
+        "essay-coniques-summary"
+      ]
+    },
+    "essay_coniques_1640/index": {
+      "id": "essay_coniques_1640/index",
+      "docname": "essay_coniques_1640/index",
+      "type": "book",
+      "title": "Essay on Conics",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/",
+      "subtitle": "Essay pour les Coniques — Blaise Pascal (Paris, 1640)",
+      "description": "Pascal’s 1640 broadside announcing the Mystic Hexagram theorem for any conic section, foundational projective definitions, and universal projective invariance.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
+      "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "facets": {
+        "author": "Blaise Pascal",
+        "year": "1640",
+        "year_sort": 1640,
+        "year_display": "1640"
+      },
+      "labels": [
+        "essay-coniques-1640-index",
+        "essay_coniques_1640-index"
+      ]
+    },
+    "essay_coniques_1640/title-fr": {
+      "id": "essay_coniques_1640/title-fr",
+      "docname": "essay_coniques_1640/title-fr",
+      "type": "book_title",
+      "title": "Essay pour les Coniques",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/title-fr.html",
+      "subtitle": "Par B. P. — A Paris, M. DC. XL.",
+      "description": "Essay pour les Coniques (1640) — French · English · Summary · Notes",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Essay pour les Coniques",
+      "facets": {
+        "author": "Blaise Pascal"
+      },
+      "labels": [
+        "essay-coniques-1640-title-fr"
+      ]
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/pascal/glossary.html",
+      "description": "Technical lexicon of early modern French projective terminology, classical Greek/Latin conic designations, and nineteenth-century incidence geometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Glossary",
+      "labels": [
+        "glossary"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Blaise Pascal",
+      "url": "https://geometor.github.io/pascal/",
+      "description": "At sixteen years old, Blaise Pascal (1623–1662) printed a single-page broadside in Paris that changed projective geometry forever. Inscribed in any circle, ellipse, parabola, or hyperbola, any hexagon’s three pairs of opposite sides meet…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Blaise Pascal Medallion"
+    },
+    "log/26.319-000000/index": {
+      "id": "log/26.319-000000/index",
+      "docname": "log/26.319-000000/index",
+      "type": "log",
+      "title": "Initialize pascal (codex)",
+      "url": "https://geometor.github.io/pascal/log/26.319-000000/",
+      "description": "Initialized geometor.pascal (codex archetype) via clerk init: the French mathematician and philosopher whose 1640 broadside Essay pour les Coniques unveiled the Mystic Hexagram theorem for any conic section.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Initialize pascal (codex)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.319-000000",
+        "tags": [
+          "init",
+          "codex"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/pascal/log/",
+      "description": "Chronological development and research log for geometor.pascal.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/geometor/pascal/__main__/index": {
+      "id": "modules/api/geometor/pascal/__main__/index",
+      "docname": "modules/api/geometor/pascal/__main__/index",
+      "type": "article",
+      "title": "geometor.pascal.__main__",
+      "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/__main__/",
+      "description": "Command-line interface for geometor.pascal.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "geometor.pascal.__main__"
+    },
+    "modules/api/geometor/pascal/app/index": {
+      "id": "modules/api/geometor/pascal/app/index",
+      "docname": "modules/api/geometor/pascal/app/index",
+      "type": "article",
+      "title": "geometor.pascal.app",
+      "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/app/",
+      "description": "Command-line interface for geometor.pascal.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "geometor.pascal.app"
+    },
+    "modules/api/geometor/pascal/hexagrammum/index": {
+      "id": "modules/api/geometor/pascal/hexagrammum/index",
+      "docname": "modules/api/geometor/pascal/hexagrammum/index",
+      "type": "article",
+      "title": "geometor.pascal.hexagrammum",
+      "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/hexagrammum/",
+      "description": "Symbolic DAG constructions and combinatorics for Blaise Pascal’s Hexagrammum Mysticum (1640).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "geometor.pascal.hexagrammum"
+    },
+    "modules/api/geometor/pascal/projective/index": {
+      "id": "modules/api/geometor/pascal/projective/index",
+      "docname": "modules/api/geometor/pascal/projective/index",
+      "type": "article",
+      "title": "geometor.pascal.projective",
+      "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/projective/",
+      "description": "Exact symbolic projective geometry and conic primitives for Blaise Pascal’s constructions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "geometor.pascal.projective"
+    },
+    "modules/api/geometor/pascal/render/index": {
+      "id": "modules/api/geometor/pascal/render/index",
+      "docname": "modules/api/geometor/pascal/render/index",
+      "type": "article",
+      "title": "geometor.pascal.render",
+      "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/render/",
+      "description": "Publication-grade interactive SVG renderer for exact projective constructions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "geometor.pascal.render"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/pascal/modules/",
+      "description": "API summary for geometor.pascal:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/apollonius": {
+      "id": "people/apollonius",
+      "docname": "people/apollonius",
+      "type": "person",
+      "title": "Apollonius of Perga",
+      "url": "https://geometor.github.io/pascal/people/apollonius.html",
+      "description": "(c. 262–c. 190 BCE · Perga & Alexandria)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga",
+      "facets": {
+        "site_url": "https://geometor.github.io/apollonius/",
+        "github_url": "https://github.com/geometor/apollonius"
+      },
+      "labels": [
+        "person-apollonius"
+      ]
+    },
+    "people/brianchon": {
+      "id": "people/brianchon",
+      "docname": "people/brianchon",
+      "type": "person",
+      "title": "Charles Julien Brianchon",
+      "url": "https://geometor.github.io/pascal/people/brianchon.html",
+      "description": "(1783–1864 · France)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Charles Julien Brianchon",
+      "labels": [
+        "person-brianchon"
+      ]
+    },
+    "people/chasles": {
+      "id": "people/chasles",
+      "docname": "people/chasles",
+      "type": "person",
+      "title": "Michel Chasles",
+      "url": "https://geometor.github.io/pascal/people/chasles.html",
+      "description": "(1793–1880 · France)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Michel Chasles",
+      "labels": [
+        "person-chasles"
+      ]
+    },
+    "people/desargues": {
+      "id": "people/desargues",
+      "docname": "people/desargues",
+      "type": "person",
+      "title": "Girard Desargues",
+      "url": "https://geometor.github.io/pascal/people/desargues.html",
+      "description": "(1591–1661 · Lyon & Paris)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Girard Desargues",
+      "labels": [
+        "person-desargues"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/pascal/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/kirkman": {
+      "id": "people/kirkman",
+      "docname": "people/kirkman",
+      "type": "person",
+      "title": "Thomas Penyngton Kirkman",
+      "url": "https://geometor.github.io/pascal/people/kirkman.html",
+      "description": "(1806–1895 · Great Britain)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Thomas Penyngton Kirkman",
+      "labels": [
+        "person-kirkman"
+      ]
+    },
+    "people/leibniz": {
+      "id": "people/leibniz",
+      "docname": "people/leibniz",
+      "type": "person",
+      "title": "Gottfried Wilhelm Leibniz",
+      "url": "https://geometor.github.io/pascal/people/leibniz.html",
+      "description": "(1646–1716 · Germany)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Gottfried Wilhelm Leibniz",
+      "labels": [
+        "person-leibniz"
+      ]
+    },
+    "people/mersenne": {
+      "id": "people/mersenne",
+      "docname": "people/mersenne",
+      "type": "person",
+      "title": "Marin Mersenne",
+      "url": "https://geometor.github.io/pascal/people/mersenne.html",
+      "description": "(1588–1648 · Paris)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Marin Mersenne",
+      "labels": [
+        "person-mersenne"
+      ]
+    },
+    "people/pappus": {
+      "id": "people/pappus",
+      "docname": "people/pappus",
+      "type": "person",
+      "title": "Pappus of Alexandria",
+      "url": "https://geometor.github.io/pascal/people/pappus.html",
+      "description": "(fl. c. 320–340 CE · Alexandria, Roman Egypt)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Pappus of Alexandria",
+      "facets": {
+        "site_url": "https://geometor.github.io/pappus/",
+        "github_url": "https://github.com/geometor/pappus"
+      },
+      "labels": [
+        "person-pappus"
+      ]
+    },
+    "people/pascal": {
+      "id": "people/pascal",
+      "docname": "people/pascal",
+      "type": "person",
+      "title": "Blaise Pascal",
+      "url": "https://geometor.github.io/pascal/people/pascal.html",
+      "description": "(1623–1662 · France)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Blaise Pascal",
+      "facets": {
+        "site_url": "https://geometor.github.io/pascal/",
+        "github_url": "https://github.com/geometor/pascal"
+      },
+      "labels": [
+        "person-pascal"
+      ]
+    },
+    "people/pluecker": {
+      "id": "people/pluecker",
+      "docname": "people/pluecker",
+      "type": "person",
+      "title": "Julius Plücker",
+      "url": "https://geometor.github.io/pascal/people/pluecker.html",
+      "description": "(1801–1868 · Germany)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Julius Plücker",
+      "labels": [
+        "person-pluecker"
+      ]
+    },
+    "people/steiner": {
+      "id": "people/steiner",
+      "docname": "people/steiner",
+      "type": "person",
+      "title": "Jakob Steiner",
+      "url": "https://geometor.github.io/pascal/people/steiner.html",
+      "description": "(1796–1863 · Switzerland & Berlin)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Jakob Steiner",
+      "facets": {
+        "site_url": "https://geometor.github.io/steiner/",
+        "github_url": "https://github.com/geometor/steiner"
+      },
+      "labels": [
+        "person-steiner"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/pascal/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/pascal/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-pascal-1640": "bibliography",
+    "cite-desargues-1639": "bibliography",
+    "cite-apollonius-conics": "bibliography",
+    "cite-pappus-synagoge": "bibliography",
+    "cite-steiner-1832": "bibliography",
+    "cite-pluecker-1830": "bibliography",
+    "cite-kirkman-1850": "bibliography",
+    "cite-chasles-1865": "bibliography",
+    "cite-smith-1929": "bibliography",
+    "connect": "connect",
+    "essay-coniques-fr": "essay_coniques_1640/essay-coniques/fr",
+    "essay-coniques-en": "essay_coniques_1640/essay-coniques/index",
+    "essay-coniques-notes": "essay_coniques_1640/essay-coniques/notes",
+    "essay-coniques-summary": "essay_coniques_1640/essay-coniques/summary",
+    "essay-coniques-1640-index": "essay_coniques_1640/index",
+    "essay_coniques_1640-index": "essay_coniques_1640/index",
+    "essay-coniques-1640-title-fr": "essay_coniques_1640/title-fr",
+    "glossary": "glossary",
+    "person-apollonius": "people/apollonius",
+    "person-brianchon": "people/brianchon",
+    "person-chasles": "people/chasles",
+    "person-desargues": "people/desargues",
+    "persons": "people/index",
+    "person-kirkman": "people/kirkman",
+    "person-leibniz": "people/leibniz",
+    "person-mersenne": "people/mersenne",
+    "person-pappus": "people/pappus",
+    "person-pascal": "people/pascal",
+    "person-pluecker": "people/pluecker",
+    "person-steiner": "people/steiner",
+    "usage": "usage/index"
+  }
+}
