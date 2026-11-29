@@ -73,10 +73,3 @@ for _excl in ("intro.rst", "modules/api/geometor/pascal/index.rst"):
     if _excl not in exclude_patterns:  # noqa: F405
         exclude_patterns.append(_excl)  # noqa: F405
 suppress_warnings = ["autoapi.python_import_resolution", "toc.not_included"]
-
-mathjax3_config = {
-    "tex": {
-        "inlineMath": [["\\(", "\\)"], ["$", "$"]],
-        "displayMath": [["\\[", "\\]"], ["$$", "$$"]],
-    }
-}
