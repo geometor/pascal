@@ -51,7 +51,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/pascal/changelog.html",
-      "description": "Initialize geometor.pascal (codex archetype): the French mathematician and philosopher whose 1640 broadside Essay pour les Coniques unveiled the Mystic Hexagram theorem for any conic section.",
+      "description": "Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and rebuilt documentation.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "changelog"
