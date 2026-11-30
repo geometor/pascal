@@ -36,5 +36,5 @@ Apparat critique
 ----------------
 
 * :doc:`/people/index`
-* :doc:`/bibliography`
+* :doc:`/bibliography/index`
 * :doc:`/glossary`
