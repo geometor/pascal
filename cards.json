@@ -150,22 +150,97 @@
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/pascal/concordance.html",
+      "url": "https://geometor.github.io/pascal/concordance/",
       "kicker": "GEOMETOR • pascal",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following pascal.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "pascal-concordance",
-        "cite-steiner-1832",
-        "cite-pluecker-1830",
+        "pascal-concordance"
+      ]
+    },
+    "concordance/kirkman-1850": {
+      "id": "concordance/kirkman-1850",
+      "docname": "concordance/kirkman-1850",
+      "type": "reference",
+      "title": "Kirkman 1850",
+      "url": "https://geometor.github.io/pascal/concordance/kirkman-1850.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Thomas Penyngton Kirkman (1850) — On the Hexagrammum Mysticum Thomas Penyngton Kirkman, “On the Hexagrammum Mysticum”, Cambridge and Dublin Mathematical Journal, Vol. 5, pp. 281–283, 1850.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Kirkman 1850",
+      "facets": {
+        "year": "1850",
+        "year_sort": 1850,
+        "year_display": "1850",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "kirkman_1850"
+      },
+      "labels": [
         "cite-kirkman-1850"
+      ]
+    },
+    "concordance/pluecker-1830": {
+      "id": "concordance/pluecker-1830",
+      "docname": "concordance/pluecker-1830",
+      "type": "reference",
+      "title": "Pluecker 1830",
+      "url": "https://geometor.github.io/pascal/concordance/pluecker-1830.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Julius Plücker (1830) — Über ein neues Übertragungsprincip Julius Plücker, “Über ein neues Übertragungsprincip in der analytischen Geometrie”, Journal für die reine und angewandte Mathematik, Vol. 5, pp.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Pluecker 1830",
+      "facets": {
+        "year": "1830",
+        "year_sort": 1830,
+        "year_display": "1830",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "pluecker_1830"
+      },
+      "labels": [
+        "cite-pluecker-1830"
+      ]
+    },
+    "concordance/steiner-1832": {
+      "id": "concordance/steiner-1832",
+      "docname": "concordance/steiner-1832",
+      "type": "reference",
+      "title": "Steiner 1832",
+      "url": "https://geometor.github.io/pascal/concordance/steiner-1832.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Jakob Steiner (1832) — Systematische Entwicklung Jakob Steiner, Systematische Entwicklung der Abhängigkeit geometrischer Gestalten von einander, Berlin: Fincke, 1832.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Steiner 1832",
+      "facets": {
+        "year": "1832",
+        "year_sort": 1832,
+        "year_display": "1832",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "steiner_1832"
+      },
+      "labels": [
+        "cite-steiner-1832"
       ]
     },
     "connect": {
@@ -773,10 +848,10 @@
     "bibliography": "bibliography/index",
     "cite-pappus-synagoge": "bibliography/pappus-synagoge",
     "cite-pascal-1640": "bibliography/pascal-1640",
-    "pascal-concordance": "concordance",
-    "cite-steiner-1832": "concordance",
-    "cite-pluecker-1830": "concordance",
-    "cite-kirkman-1850": "concordance",
+    "pascal-concordance": "concordance/index",
+    "cite-kirkman-1850": "concordance/kirkman-1850",
+    "cite-pluecker-1830": "concordance/pluecker-1830",
+    "cite-steiner-1832": "concordance/steiner-1832",
     "connect": "connect",
     "essay-coniques-fr": "essay_coniques_1640/essay-coniques/fr",
     "essay-coniques-en": "essay_coniques_1640/essay-coniques/index",

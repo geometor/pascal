@@ -73,4 +73,4 @@ Reference & Project
    about/index
    usage/index
    sources/index
-   concordance
+   concordance/index
