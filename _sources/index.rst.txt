@@ -15,26 +15,9 @@ At sixteen years old, **Blaise Pascal** (1623–1662) printed a single-page broa
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/constructions/pascal_hexagrammum.svg
-         :alt: Blaise Pascal 1640 Hexagrammum Mysticum inscribed in a conic section
-         :target: essay_coniques_1640/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Paris Broadside · February 1640 · 4 Synchronized Tracks · 4 Vector Plates
-
-      **Essay on Conics** (*Essay pour les Coniques*) — The complete 1640 *placard* across **English · French · Summary · Notes**, paired with **4 calibrated interactive vector plates** exploring the Mystic Hexagram, Steiner's 60 Pascal lines, and the golden-ratio :math:`\mathbb{Q}(\phi)` hexagram.
-
-      .. container:: home-actions
-
-         * :doc:`Open Essay on Conics → <essay_coniques_1640/index>`
-         * :doc:`Read English Text → <essay_coniques_1640/essay-coniques/index>`
-         * :doc:`Original 1640 French → <essay_coniques_1640/essay-coniques/fr>`
-         * :doc:`Symbolic Notes → <essay_coniques_1640/essay-coniques/notes>`
+.. card:: essay_coniques_1640/index
+   :layout: hero
+   :highlights: English Text <essay_coniques_1640/essay-coniques/index>, Original 1640 French <essay_coniques_1640/essay-coniques/fr>, Symbolic Notes <essay_coniques_1640/essay-coniques/notes>
 
 Key Features
 ------------

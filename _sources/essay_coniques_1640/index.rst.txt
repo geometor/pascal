@@ -11,6 +11,9 @@
 :year: 1640
 :tracks: English: index | French: title-fr
 :excerpt: Pascal's 1640 broadside announcing the Mystic Hexagram theorem for any conic section, foundational projective definitions, and universal projective invariance.
+:kicker: Paris Broadside · February 1640 · 4 Synchronized Tracks · 4 Vector Plates
+:description: Essay on Conics (Essay pour les Coniques) — The complete 1640 placard across English · French · Summary · Notes.
+:card_image: _static/constructions/pascal_hexagrammum.svg
 
 .. _essay-coniques-1640-index:
 .. _essay_coniques_1640-index:
