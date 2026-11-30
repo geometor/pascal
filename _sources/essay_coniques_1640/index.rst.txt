@@ -61,7 +61,7 @@ Scholarly Apparatus
 -------------------
 
 * :doc:`/people/index` — Biographical register of Pascal, Desargues, Pappus, Apollonius, Steiner, Plücker, and Kirkman.
-* :doc:`/bibliography` — Critical editions and foundational projective treatises.
+* :doc:`/bibliography/index` — Critical editions and foundational projective treatises.
 * :doc:`/glossary` — Early modern French and projective mathematical terminology.
 
 .. toctree::

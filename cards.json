@@ -23,28 +23,119 @@
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/apollonius-conics": {
+      "id": "bibliography/apollonius-conics",
+      "docname": "bibliography/apollonius-conics",
+      "type": "reference",
+      "title": "Apollonii Pergaei quae Graece exstant",
+      "url": "https://geometor.github.io/pascal/bibliography/apollonius-conics.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Apollonius of Perga, Conics (Books I–VIII), ed. J. L. Heiberg, 2 vols., Leipzig: Teubner, 1891–1893.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Apollonii Pergaei quae Graece exstant",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1893"
+      },
+      "bib": {
+        "citation_key": "apollonius_conics"
+      },
+      "labels": [
+        "cite-apollonius-conics"
+      ]
+    },
+    "bibliography/desargues-1639": {
+      "id": "bibliography/desargues-1639",
+      "docname": "bibliography/desargues-1639",
+      "type": "reference",
+      "title": "Brouillon project",
+      "url": "https://geometor.github.io/pascal/bibliography/desargues-1639.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Girard Desargues, Brouillon project d’une atteinte aux événemens des rencontres du cône avec un plan, Paris, 1639.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Brouillon project",
+      "facets": {
+        "author": "Girard Desargues",
+        "year": "1639",
+        "year_sort": 1639,
+        "year_display": "1639"
+      },
+      "bib": {
+        "citation_key": "desargues_1639"
+      },
+      "labels": [
+        "cite-desargues-1639"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/pascal/bibliography.html",
+      "url": "https://geometor.github.io/pascal/bibliography/",
       "kicker": "GEOMETOR • pascal",
-      "description": "Primary editions, foundational treatises, and scholarly literature on Blaise Pascal’s Essay pour les Coniques (1640) and the projective geometry of the Hexagrammum Mysticum.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1662).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-pascal-1640",
-        "cite-desargues-1639",
-        "cite-apollonius-conics",
-        "cite-pappus-synagoge",
-        "cite-steiner-1832",
-        "cite-pluecker-1830",
-        "cite-kirkman-1850",
-        "cite-chasles-1865",
-        "cite-smith-1929"
+        "bibliography"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Pappi Alexandrini Collectionis quae supersunt",
+      "url": "https://geometor.github.io/pascal/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Pappus of Alexandria, Synagoge (Mathematical Collection), ed. Friedrich Hultsch, 3 vols., Berlin: Weidmann, 1876–1878.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Pappi Alexandrini Collectionis quae supersunt",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1878"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/pascal-1640": {
+      "id": "bibliography/pascal-1640",
+      "docname": "bibliography/pascal-1640",
+      "type": "reference",
+      "title": "Essay pour les coniques",
+      "url": "https://geometor.github.io/pascal/bibliography/pascal-1640.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Blaise Pascal, Essay pour les coniques, Paris: broadside printed under the initials B. P., February 1640. Public Domain.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Essay pour les coniques",
+      "facets": {
+        "author": "Blaise Pascal",
+        "year": "1640",
+        "year_sort": 1640,
+        "year_display": "1640"
+      },
+      "bib": {
+        "citation_key": "pascal_1640"
+      },
+      "labels": [
+        "cite-pascal-1640"
       ]
     },
     "changelog": {
@@ -58,6 +149,24 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/pascal/concordance.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following pascal.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "pascal-concordance",
+        "cite-steiner-1832",
+        "cite-pluecker-1830",
+        "cite-kirkman-1850"
+      ]
     },
     "connect": {
       "id": "connect",
@@ -567,6 +676,70 @@
         "person-steiner"
       ]
     },
+    "sources/chasles-1865": {
+      "id": "sources/chasles-1865",
+      "docname": "sources/chasles-1865",
+      "type": "source_record",
+      "title": "Traité des sections coniques",
+      "url": "https://geometor.github.io/pascal/sources/chasles-1865.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Michel Chasles, Traité des sections coniques, Paris: Gauthier-Villars, 1865.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Traité des sections coniques",
+      "facets": {
+        "author": "Michel Chasles",
+        "year": "1865",
+        "year_sort": 1865,
+        "year_display": "1865"
+      },
+      "bib": {
+        "citation_key": "chasles_1865"
+      },
+      "labels": [
+        "cite-chasles-1865"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/pascal/sources/",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Primary archival witnesses, manuscripts, and critical editions used to prepare this Digital Scriptorium edition.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/smith-1929": {
+      "id": "sources/smith-1929",
+      "docname": "sources/smith-1929",
+      "type": "source_record",
+      "title": "A Source Book in Mathematics",
+      "url": "https://geometor.github.io/pascal/sources/smith-1929.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "David Eugene Smith (ed.), A Source Book in Mathematics, New York: McGraw-Hill, 1929; reprint New York: Dover, 1959. Contains the English translation of Pascal’s Essay on Conics by Dr. Frances Marguerite Clarke…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "A Source Book in Mathematics",
+      "facets": {
+        "author": "David Eugene Smith",
+        "year": "1929",
+        "year_sort": 1929,
+        "year_display": "1929",
+        "edition_year": "1959"
+      },
+      "bib": {
+        "citation_key": "smith_1929"
+      },
+      "labels": [
+        "cite-smith-1929"
+      ]
+    },
     "todos/index": {
       "id": "todos/index",
       "docname": "todos/index",
@@ -595,16 +768,15 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-pascal-1640": "bibliography",
-    "cite-desargues-1639": "bibliography",
-    "cite-apollonius-conics": "bibliography",
-    "cite-pappus-synagoge": "bibliography",
-    "cite-steiner-1832": "bibliography",
-    "cite-pluecker-1830": "bibliography",
-    "cite-kirkman-1850": "bibliography",
-    "cite-chasles-1865": "bibliography",
-    "cite-smith-1929": "bibliography",
+    "cite-apollonius-conics": "bibliography/apollonius-conics",
+    "cite-desargues-1639": "bibliography/desargues-1639",
+    "bibliography": "bibliography/index",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-pascal-1640": "bibliography/pascal-1640",
+    "pascal-concordance": "concordance",
+    "cite-steiner-1832": "concordance",
+    "cite-pluecker-1830": "concordance",
+    "cite-kirkman-1850": "concordance",
     "connect": "connect",
     "essay-coniques-fr": "essay_coniques_1640/essay-coniques/fr",
     "essay-coniques-en": "essay_coniques_1640/essay-coniques/index",
@@ -626,6 +798,9 @@
     "person-pascal": "people/pascal",
     "person-pluecker": "people/pluecker",
     "person-steiner": "people/steiner",
+    "cite-chasles-1865": "sources/chasles-1865",
+    "sources": "sources/index",
+    "cite-smith-1929": "sources/smith-1929",
     "usage": "usage/index"
   }
 }

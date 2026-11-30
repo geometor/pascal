@@ -52,7 +52,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Blaise Pascal, Girard Desargues, Pappus of Alexandria, Apollonius, Jakob Steiner, and Julius Plücker
-      * :doc:`Bibliography <bibliography>` — 1640 Paris broadside, *Œuvres* (1908/1923), and foundational projective treatises
+      * :doc:`Bibliography </bibliography/index>` — 1640 Paris broadside, *Œuvres* (1908/1923), and foundational projective treatises
       * :doc:`Glossary <glossary>` — Early modern French and projective geometry terminology
 
    .. container:: home-col
@@ -68,7 +68,9 @@ Reference & Project
 
    essay_coniques_1640/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    about/index
    usage/index
+   sources/index
+   concordance
