@@ -17,6 +17,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/pascal/about/",
+      "kicker": "GEOMETOR • pascal",
       "description": "the French mathematician and philosopher whose 1640 broadside Essay pour les Coniques unveiled the Mystic Hexagram theorem for any conic section",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -28,6 +29,7 @@
       "type": "article",
       "title": "Bibliography",
       "url": "https://geometor.github.io/pascal/bibliography.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "Primary editions, foundational treatises, and scholarly literature on Blaise Pascal’s Essay pour les Coniques (1640) and the projective geometry of the Hexagrammum Mysticum.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -51,6 +53,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/pascal/changelog.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and rebuilt documentation.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -62,6 +65,7 @@
       "type": "section",
       "title": "Connect",
       "url": "https://geometor.github.io/pascal/connect.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -76,6 +80,7 @@
       "type": "article",
       "title": "Demo",
       "url": "https://geometor.github.io/pascal/demos/demo.html",
+      "kicker": "GEOMETOR • pascal",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "Demo"
@@ -86,6 +91,7 @@
       "type": "article",
       "title": "Demos",
       "url": "https://geometor.github.io/pascal/demos/",
+      "kicker": "GEOMETOR • pascal",
       "description": "Executable demonstration scripts in demos/:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -97,11 +103,18 @@
       "type": "section",
       "title": "Essay pour les Coniques (Texte Original)",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/fr.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "Quand plusieurs lignes droites se rencontrent en un même point, ou sont entr’elles parallèles, toutes ces lignes sont dites de mesme ordre, ou de mesme ordonnance, & la totalité de ces lignes est appellée un ordre de lignes, ou une…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
       "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
       "labels": [
         "essay-coniques-fr"
       ]
@@ -112,11 +125,18 @@
       "type": "section",
       "title": "Essay on Conics (English Translation)",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/",
+      "kicker": "GEOMETOR • pascal",
       "description": "When several straight lines meet at the same point, or are parallel to each other, all these lines are said to be of the same order or of the same ordonnance, and the totality of these lines is termed an order of lines, or an ordonnance…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
       "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
       "labels": [
         "essay-coniques-en"
       ]
@@ -127,11 +147,18 @@
       "type": "section",
       "title": "Scholarly Notes & Historical Context",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/notes.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "In February 1640, sixteen-year-old Blaise Pascal printed approximately fifty copies of a single large folio sheet titled ESSAY POUR LES CONIQUES. Par B. P. in Paris. Only two original exemplars are known to survive today: one preserved in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
       "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
       "labels": [
         "essay-coniques-notes"
       ]
@@ -142,11 +169,18 @@
       "type": "section",
       "title": "Mathematical Summary & Symbolic Architecture",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/summary.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "Thirteen centuries after Pappus of Alexandria proved his Hexagon Lemma (Synagoge VII.139) for six points distributed along two straight lines a and b, sixteen-year-old Blaise Pascal published a single printed broadsheet in February…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
       "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
       "labels": [
         "essay-coniques-summary"
       ]
@@ -158,7 +192,7 @@
       "title": "Essay on Conics",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/",
       "subtitle": "Essay pour les Coniques — Blaise Pascal (Paris, 1640)",
-      "kicker": "Paris Broadside · February 1640 · 4 Synchronized Tracks · 4 Vector Plates",
+      "kicker": "GEOMETOR • pascal",
       "hero_kicker": "Paris Broadside · February 1640 · 4 Synchronized Tracks · 4 Vector Plates",
       "description": "Essay on Conics (Essay pour les Coniques) — The complete 1640 placard across English · French · Summary · Notes.",
       "description_source": "meta",
@@ -169,7 +203,11 @@
         "author": "Blaise Pascal",
         "year": "1640",
         "year_sort": 1640,
-        "year_display": "1640"
+        "year_display": "1640",
+        "languages": [
+          "English",
+          "French"
+        ]
       },
       "labels": [
         "essay-coniques-1640-index",
@@ -183,12 +221,17 @@
       "title": "Essay pour les Coniques",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/title-fr.html",
       "subtitle": "Par B. P. — A Paris, M. DC. XL.",
+      "kicker": "GEOMETOR • pascal",
       "description": "Essay pour les Coniques (1640) — French · English · Summary · Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "Essay pour les Coniques",
       "facets": {
-        "author": "Blaise Pascal"
+        "author": "Blaise Pascal",
+        "languages": [
+          "English",
+          "French"
+        ]
       },
       "labels": [
         "essay-coniques-1640-title-fr"
@@ -200,6 +243,7 @@
       "type": "article",
       "title": "Glossary",
       "url": "https://geometor.github.io/pascal/glossary.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "Technical lexicon of early modern French projective terminology, classical Greek/Latin conic designations, and nineteenth-century incidence geometry.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -214,6 +258,7 @@
       "type": "project",
       "title": "Blaise Pascal",
       "url": "https://geometor.github.io/pascal/",
+      "kicker": "GEOMETOR • pascal",
       "description": "At sixteen years old, Blaise Pascal (1623–1662) printed a single-page broadside in Paris that changed projective geometry forever. Inscribed in any circle, ellipse, parabola, or hyperbola, any hexagon’s three pairs of opposite sides meet…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -226,6 +271,7 @@
       "type": "log",
       "title": "Initialize pascal (codex)",
       "url": "https://geometor.github.io/pascal/log/26.319-000000/",
+      "kicker": "GEOMETOR • pascal",
       "description": "Initialized geometor.pascal (codex archetype) via clerk init: the French mathematician and philosopher whose 1640 broadside Essay pour les Coniques unveiled the Mystic Hexagram theorem for any conic section.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -248,6 +294,7 @@
       "type": "article",
       "title": "Log",
       "url": "https://geometor.github.io/pascal/log/",
+      "kicker": "GEOMETOR • pascal",
       "description": "Chronological development and research log for geometor.pascal.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -259,6 +306,7 @@
       "type": "article",
       "title": "geometor.pascal.__main__",
       "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/__main__/",
+      "kicker": "GEOMETOR • pascal",
       "description": "Command-line interface for geometor.pascal.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -270,6 +318,7 @@
       "type": "article",
       "title": "geometor.pascal.app",
       "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/app/",
+      "kicker": "GEOMETOR • pascal",
       "description": "Command-line interface for geometor.pascal.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -281,6 +330,7 @@
       "type": "article",
       "title": "geometor.pascal.hexagrammum",
       "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/hexagrammum/",
+      "kicker": "GEOMETOR • pascal",
       "description": "Symbolic DAG constructions and combinatorics for Blaise Pascal’s Hexagrammum Mysticum (1640).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -292,6 +342,7 @@
       "type": "article",
       "title": "geometor.pascal.projective",
       "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/projective/",
+      "kicker": "GEOMETOR • pascal",
       "description": "Exact symbolic projective geometry and conic primitives for Blaise Pascal’s constructions.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -303,6 +354,7 @@
       "type": "article",
       "title": "geometor.pascal.render",
       "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/render/",
+      "kicker": "GEOMETOR • pascal",
       "description": "Publication-grade interactive SVG renderer for exact projective constructions.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -314,6 +366,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/pascal/modules/",
+      "kicker": "GEOMETOR • pascal",
       "description": "API summary for geometor.pascal:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -325,6 +378,7 @@
       "type": "person",
       "title": "Apollonius of Perga",
       "url": "https://geometor.github.io/pascal/people/apollonius.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(c. 262–c. 190 BCE · Perga & Alexandria)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -343,6 +397,7 @@
       "type": "person",
       "title": "Charles Julien Brianchon",
       "url": "https://geometor.github.io/pascal/people/brianchon.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1783–1864 · France)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -357,6 +412,7 @@
       "type": "person",
       "title": "Michel Chasles",
       "url": "https://geometor.github.io/pascal/people/chasles.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1793–1880 · France)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -371,6 +427,7 @@
       "type": "person",
       "title": "Girard Desargues",
       "url": "https://geometor.github.io/pascal/people/desargues.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1591–1661 · Lyon & Paris)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -385,6 +442,7 @@
       "type": "article",
       "title": "People",
       "url": "https://geometor.github.io/pascal/people/",
+      "kicker": "GEOMETOR • pascal",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "People",
@@ -398,6 +456,7 @@
       "type": "person",
       "title": "Thomas Penyngton Kirkman",
       "url": "https://geometor.github.io/pascal/people/kirkman.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1806–1895 · Great Britain)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -412,6 +471,7 @@
       "type": "person",
       "title": "Gottfried Wilhelm Leibniz",
       "url": "https://geometor.github.io/pascal/people/leibniz.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1646–1716 · Germany)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -426,6 +486,7 @@
       "type": "person",
       "title": "Marin Mersenne",
       "url": "https://geometor.github.io/pascal/people/mersenne.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1588–1648 · Paris)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -440,6 +501,7 @@
       "type": "person",
       "title": "Pappus of Alexandria",
       "url": "https://geometor.github.io/pascal/people/pappus.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(fl. c. 320–340 CE · Alexandria, Roman Egypt)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -458,6 +520,7 @@
       "type": "person",
       "title": "Blaise Pascal",
       "url": "https://geometor.github.io/pascal/people/pascal.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1623–1662 · France)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -476,6 +539,7 @@
       "type": "person",
       "title": "Julius Plücker",
       "url": "https://geometor.github.io/pascal/people/pluecker.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1801–1868 · Germany)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -490,6 +554,7 @@
       "type": "person",
       "title": "Jakob Steiner",
       "url": "https://geometor.github.io/pascal/people/steiner.html",
+      "kicker": "GEOMETOR • pascal",
       "description": "(1796–1863 · Switzerland & Berlin)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
@@ -508,6 +573,7 @@
       "type": "article",
       "title": "Todos",
       "url": "https://geometor.github.io/pascal/todos/",
+      "kicker": "GEOMETOR • pascal",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "Todos"
@@ -518,6 +584,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/pascal/usage/",
+      "kicker": "GEOMETOR • pascal",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
