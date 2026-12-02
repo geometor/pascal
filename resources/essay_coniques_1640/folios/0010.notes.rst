@@ -1,0 +1,17 @@
+:folio: 0010
+:page: 259
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0010 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 259 (Internet Archive leaf n313, ``2102 × 3739`` px).
+* **Running Header**: ``ESSAY POUR LES CONIQUES`` (centered), ``259`` (top right).
+* **Critical Collation vs. 1640 Broadside (`0002.png`)**:
+  * **Restored 1640 Reading (``droicte AB``)**: Brunschvicg p. 259 line 11 misprints ``au quarré de la droitce AB ;`` (transposing *c* and *t*). Direct verification of ``0002.png`` confirms Pascal printed ``au quarré de la droicte AB``, restored in ``0010.rst``.
+  * ``0002.png`` prints ``és poincts DF`` (without comma between ``D`` and ``F``) and ``la somme des quarrez des droictes DE, DF, sera egale``; Brunschvicg separates ``ès points D, F``.
+  * ``0002.png`` prints ``Trouuer deux diametres coniuguez en angle donné.`` and ``Trouuer deux diametres en angle donné & en raison donnée.`` on two separate indented lines, matching Brunschvicg's paragraph breaks.
+* **Mathematical Footnote Clarification (`[#f0010-1]`)**:
+  * On p. 259 footnote 1, Brunschvicg momentarily confused Apollonius's classical term *le rectangle de la figure* (*εἶδος*, *Conics* I.15–16, I.21 — the rectangle contained by transverse diameter :math:`2a` and *latus rectum* :math:`p = 2b^2/a`, area :math:`4b^2`) with a circumscribed rectangle, and misprinted ``DE + DF`` for :math:`\mathrm{DE}^2 + \mathrm{DF}^2`. With :math:`\mathrm{AB}^2 = \frac{1}{4}(2a \cdot p) = b^2`, similar triangles give :math:`\mathrm{DF}/\mathrm{AB} = \mathrm{CD}/\mathrm{CA} = x/a`, so :math:`\mathrm{DE}^2 + \mathrm{DF}^2 = b^2(1 - x^2/a^2) + b^2(x^2/a^2) = b^2 = \mathrm{AB}^2` for any ellipse or circle, and :math:`\mathrm{DF}^2 - \mathrm{DE}^2 = \mathrm{AB}^2` for any hyperbola.
+* **Continuity**: Page ends mid-word with hyphenated ``davan-`` → healed seamlessly with ``tage`` at the top of Folio ``0011`` (p. 260).

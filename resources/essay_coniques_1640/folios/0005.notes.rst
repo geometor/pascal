@@ -1,0 +1,17 @@
+:folio: 0005
+:page: 254
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0005 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 254 (Internet Archive leaf n308, ``2102 × 3739`` px).
+* **Running Header**: ``254`` (top left), ``ŒUVRES`` (centered).
+* **Marginal Callout**: ``Fig. I.`` in left margin beside ``Ces deux Lemmes posez...`` (matching the left margin ``Fig. I.`` on the 1640 broadside ``0002.png``).
+* **Collation vs. 1640 Broadside (`0002.png`)**:
+  * Heading: ``0002.png`` prints ``LEMM. II.``; Brunschvicg prints ``LEMME II.``. Note that the following paragraph announcing *un troisieme Lemme* carries no separate printed heading in either witness (we supply structural subheading ``Lemme III.`` to demarcate Pascal's third lemma cleanly).
+  * In Lemma III, ``0002.png`` prints ``és points, P, O, N, Q,`` and ``cela sera vn troisiéme Lemme.`` (comma before ``cela``, acute accent on ``troisiéme``); Brunschvicg prints ``ès points P, O, N, Q,`` and ``. Cela sera un troisieme Lemme``.
+  * In the next paragraph (which runs across the physical fold crease on ``0002.png``), ``0002.png`` prints ``Lemmes`` and ``Elemens Coniques`` capitalized, whereas Brunschvicg prints lowercase ``lemmes`` and ``Elemens coniques``.
+* **Footnote Continuity**: The upper block of the footnote region on p. 254 continues footnote 2 from p. 253 (already closed on ``0004.rst``), followed by p. 254's own footnotes 1 and 2 (``[#f0005-1]``, ``[#f0005-2]``).
+* **Continuity**: Sentence ends at ``&c.,`` and continues at the top of Folio ``0006`` (p. 255) with ``la restitution du Cone...``.

@@ -1,0 +1,22 @@
+:folio: 0002
+:page: 1640 Broadside
+:unit: essay_coniques_1640/broadside
+:language: en
+
+Folio 0002 — Visual Audit & Broadside Collation Notes
+=====================================================
+
+* **Witness**: Full upright photographic facsimile (``2316 × 3068`` px, Internet Archive ``uvresdeblaisepas00pasc``, leaf n305; plate caption at bottom right ``t. I, p. 252.``) of Blaise Pascal's original single-sheet folio placard *ESSAY POUR LES CONIQUES. Par B. P. — A PARIS, M. DC. XL.* (February 1640), photographed from the Bibliothèque nationale de France exemplar (circular stamp visible overlapping *DEFINITION PREMIERE.*).
+* **Physical Features**:
+  * Three engraved woodcut diagrams arranged across the upper register: ``Fig. 1.`` (top left), ``.2.`` (lower left, immediately beneath ``Fig. 1.``), and ``3`` (top right).
+  * Title line in spaced capitals ``ESSAY POUR LES CONIQUES.`` followed to the right by ``Par B. P.``; floral decorative woodcut drop-cap ``Q`` opening ``[Q]VAND plusieurs lignes droictes...``.
+  * Pronounced horizontal fold crease running across the middle of the sheet through the line beginning *diametres & costez droits, des tangentes &c. la restitution du Cone presque sur toutes les données, la description des sections de Cone par points, &c.*
+  * Closing colophon centered at foot: ``A PARIS, M. DC. XL.`` (no *Avec permission* line appears on the broadside).
+* **Graphics & Vector Calibration (`0002.json`)**:
+  * ``0002.g0.png`` (``bbox: [12, 28, 2281, 3000]``, ``kind: "plate_sheet"``, ``publish_png: true``, ``invert_png: true``): Full broadside sheet trimming outer margins and the 1908 plate caption ``t. I, p. 252.``.
+  * ``0002.g1.png`` + ``0002.g1.svg`` (``bbox: [450, 38, 660, 326]``, ``kind: "diagram"``, ``publish_png: false``): Calibrated 5-layer ``.euclid-graphic`` vector construction of ``Fig. 1.`` (**100.00%** stroke-to-ink overlap at ``<= 2.5 px``; 26 points, conic ``( P K V )``, 11 lines, 41 segment/chord overlays, 2 polygons). Note that the point ``μ`` (intersection ``MV ∩ SK`` defined in Lemma I) is not printed as a letter on the 1640 woodcut and is placed as a subtle auxiliary vertex at the exact intersection ``[ V M ] ∩ [ K S ]``.
+  * ``0002.g2.png`` + ``0002.g2.svg`` (``bbox: [462, 338, 430, 310]``, ``kind: "diagram"``, ``publish_png: false``): Calibrated 5-layer ``.euclid-graphic`` vector construction of ``Fig. 2.`` (**99.25%** stroke-to-ink overlap at ``<= 2.5 px``, **99.92%** at ``<= 3.0 px``; 15 points, conic ``( A G E )``, 8 lines, 10 segment overlays).
+  * ``0002.g3.png`` + ``0002.g3.svg`` (``bbox: [1362, 180, 476, 448]``, ``kind: "diagram"``, ``publish_png: false``): Calibrated 5-layer ``.euclid-graphic`` vector construction of ``Fig. 3.`` (**100.00%** stroke-to-ink overlap at ``<= 2.5 px``; 14 points, conic ``( B C F G K D )``, 4 secant lines, quadrilateral ``< M N P O >``, 16 segment overlays).
+* **Key Orthographic & Typographical Conventions of the 1640 Broadside vs. Brunschvicg (pp. 252–260)**:
+  * The 1640 placard retains Renaissance long *s* (*ſ*), initial *v* for *u* (*vn*, *vne*, *vniuerselle*), medial *u* for *v* (*auoir*, *sçauoir*, *merueilleuse*, *trouué*), *i* for *j* (*ie*, *iuge*), acute ``és`` (for Brunschvicg ``ès``), abbreviated headings ``LEMM. I.`` / ``LEMM. II.``, and left-hand marginal figure callouts (``Figure. I.``, ``Fig. I.``, ``Fig. III.``, ``Fig. II.``).
+  * Crucially, the 1640 broadside preserves three readings that correct typographical errors introduced in Brunschvicg's edition: (1) ``O, P, Q, N`` in Lemma I (Brunschvicg p. 253 misprints ``O, P, O, N``); (2) ``Fig. III.`` in the margin of the four-line theorem (Brunschvicg p. 257 misprints ``Fig. II.``); and (3) ``droicte AB`` in the conjugate-diameter theorem (Brunschvicg p. 259 misprints ``droitce AB``). Conversely, Brunschvicg corrects three original 1640 printer errors: ``EF, FC`` → ``EF, FG``; ``C, B, E, D`` → ``C, B, F, D``; and supplied ``[des]`` in ``au rectangle [des] droites XR, Xψ``.

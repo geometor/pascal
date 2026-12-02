@@ -1,0 +1,14 @@
+:folio: 0011
+:page: 260
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0011 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 260 (Internet Archive leaf n314, ``2102 × 3739`` px).
+* **Running Header**: ``260`` (top left), ``OEUVRES`` (centered, unligatured ``OE``).
+* **Collation vs. 1640 Broadside (`0002.png`)**:
+  * Completes the hyphenated word ``davan-`` / ``tage`` from Folio ``0010`` (p. 259).
+  * ``0002.png`` prints ``aduant``, ``apres quoy``, ``iuge``, ``iusques``, and centered colophon ``A PARIS, M. DC. XL.`` in full spaced capitals; Brunschvicg prints ``advant``, ``après quoy``, ``juge``, ``jusques``, and left-indented bold ``A Paris, M. DC. XL.`` followed by a short centered rule.
+  * **Important Correction**: Earlier digital transcriptions erroneously appended ``Avec permission.`` after the colophon; direct visual inspection of both ``0002.png`` and ``0011.png`` confirms that no such line exists on the 1640 broadside or in Brunschvicg's edition.

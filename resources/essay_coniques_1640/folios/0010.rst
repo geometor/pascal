@@ -1,0 +1,18 @@
+:folio: 0010
+:page: 259
+:unit: essay_coniques_1640/essay-coniques
+:section: essay-coniques
+:title: Essay pour les Coniques
+:language: fr
+
+l'hyperbole ou de l'elipse, ou du cercle :g:`AGE <0002.g2:( A G E )>`, dont le centre est :g:`C <0002.g2:C>`, on mene la droicte :g:`AB <0002.g2:[ A B ]>`, touchante au poinct :g:`A <0002.g2:A>` la section, & qu'ayant mené le diametre :g:`CA <0002.g2:/ C A />`, on prenne la droicte :g:`AB <0002.g2:/ A B />` dont le quarré soit egal au quart du rectangle de la figure\ [#f0010-1]_, & qu'on mene :g:`CB <0002.g2:[ C B ]>`, alors, quelque droicte qu'on mene, comme :g:`DE <0002.g2:[ L F ]>`, parallele à la droicte :g:`AB <0002.g2:[ A B ]>`, coupante la section en :g:`E <0002.g2:E>`, & les droictes :g:`AC <0002.g2:[ A C ]>`, :g:`CB <0002.g2:[ C B ]>`, ès points :g:`D <0002.g2:D>`, :g:`F <0002.g2:F>` : si la section :g:`AGE <0002.g2:( A G E )>` est une elipse ou un cercle, la somme des quarrez des droictes :g:`DE <0002.g2:/ D E />`, :g:`DF <0002.g2:/ D F />`, sera egale au quarré de la droicte :g:`AB <0002.g2:/ A B />` ; & dans l'hyperbole, la difference des mesmes quarrez des droictes :g:`DE <0002.g2:/ D E />`, :g:`DF <0002.g2:/ D F />`, sera egale au quarré de la droicte :g:`AB <0002.g2:/ A B />`.
+
+Nous deduirons aussi quelques problemes, par exemple : D'un poinct donné mener une droicte touchante une section de Cone donnée.
+
+Trouver deux diametres conjuguez en angle donné.
+
+Trouver deux diametres en angle donné & en raison donnée.
+
+Nous avons plusieurs autres Problemes & Theoremes, & plusieurs consequences des precedens ; mais la defiance que j'ay de mon peu d'experience & de capacité ne me permet pas d'en avancer davan-
+
+.. [#f0010-1] Desargues avait traité des questions analogues dans son *Brouillon Project* (*Œuv. de Desargues*, I, p. 202 et p. 284). En langage d'Apollonius, le *rectangle de la figure* (τὸ εἶδος) vaut :math:`2a \cdot p = 4b^2` (produit du diamètre transverse par le côté droit), de sorte que son quart vaut :math:`b^2` et :math:`\mathrm{AB} = b` (demi-diamètre conjugué à :math:`\mathrm{CA}`). Les énoncés de Desargues et Pascal conduisent immédiatement à l'équation des sections coniques.

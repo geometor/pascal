@@ -1,0 +1,30 @@
+:folio: 0001
+:page: Title
+:unit: title-fr
+:section: title
+:title: Œuvres de Blaise Pascal, Tome I
+:language: fr
+
+.. container:: title-page
+
+   | **ŒUVRES**
+   | DE
+   | **BLAISE PASCAL**
+   | PUBLIÉES
+   | SUIVANT L'ORDRE CHRONOLOGIQUE
+   | AVEC DOCUMENTS COMPLÉMENTAIRES, INTRODUCTIONS ET NOTES,
+   | PAR
+   | **LÉON BRUNSCHVICG** ET **PIERRE BOUTROUX**
+
+   | **I**
+   | BIOGRAPHIES
+   | PASCAL JUSQU'A SON ARRIVÉE A PARIS (1647).
+
+   | DEUXIÈME ÉDITION
+
+   | **PARIS**
+   | **LIBRAIRIE HACHETTE**
+   | BOULEVARD SAINT-GERMAIN, 79
+   | —
+   | 1923
+   | *Tous droits réservés*

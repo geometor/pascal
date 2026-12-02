@@ -1,24 +1,106 @@
 {
   "edition": "essay_coniques_1640",
-  "title": "Essay pour les Coniques",
+  "book_docsrc": "essay_coniques_1640",
+  "title": "Essay pour les Coniques (Paris, February 1640)",
   "author": "Blaise Pascal",
-  "tracks": [
-    "en",
-    "fr",
-    "summary",
-    "notes"
-  ],
-  "sections": [
+  "publisher": "Single-sheet broadside (Paris, 1640); Brunschvicg & Boutroux (Hachette, 1923)",
+  "year": 1640,
+  "witness": "Internet Archive uvresdeblaisepas00pasc (BnF 1640 Broadside photographic facsimile facing p. 252 + Brunschvicg & Boutroux Tome I, 2e éd., 1923, pp. 252–260)",
+  "total_scans": 11,
+  "content_folios": 11,
+  "non_content_folios": 0,
+  "folios": {
+    "0001": {"kind": "title_page", "printed_page": "Title", "unit": "title-fr", "notes": "Œuvres de Blaise Pascal, Tome I (2e éd., Hachette, 1923) title page"},
+    "0002": {"kind": "plate", "printed_page": "1640 Broadside", "unit": "essay_coniques_1640/broadside", "notes": "Full photographic facsimile of the Feb. 1640 Paris placard (0002.g0.png + calibrated Figs. 1–3)"},
+    "0003": {"kind": "body", "printed_page": "252", "unit": "essay_coniques_1640/essay-coniques", "notes": "ESSAY POUR LES CONIQUES; Définitions I–II (ordonnances de lignes, section de cône)"},
+    "0004": {"kind": "body", "printed_page": "253", "unit": "essay_coniques_1640/essay-coniques", "notes": "Définition III, Lemme I (Hexagrammum Mysticum on circle, Fig. 1), Lemme II"},
+    "0005": {"kind": "body", "printed_page": "254", "unit": "essay_coniques_1640/essay-coniques", "notes": "Lemme III (universal conic Mystic Hexagram, Fig. 1) & opening of Prop. 1"},
+    "0006": {"kind": "body", "printed_page": "255", "unit": "essay_coniques_1640/essay-coniques", "notes": "Prop. 1 (inscribed quadrangle cross-ratio invariance) & opening of Prop. 2 (Pappus/Menelaus/Carnot)"},
+    "0007": {"kind": "body", "printed_page": "256", "unit": "essay_coniques_1640/essay-coniques", "notes": "Prop. 2 (three-part Pappus–Menelaus–Carnot compound-ratio theorem, Fig. 1)"},
+    "0008": {"kind": "body", "printed_page": "257", "unit": "essay_coniques_1640/essay-coniques", "notes": "Prop. 3 (Four-line conic theorem, Fig. 3; broadside restores Fig. III vs Brunschvicg Fig. II) & tribute to Desargues"},
+    "0009": {"kind": "body", "printed_page": "258", "unit": "essay_coniques_1640/essay-coniques", "notes": "Prop. 4 (Desargues's six-point involution theorem, Fig. 1; broadside restores YR, Yψ)"},
+    "0010": {"kind": "body", "printed_page": "259", "unit": "essay_coniques_1640/essay-coniques", "notes": "Prop. 5 (conjugate-diameter square theorem, Fig. 2; broadside restores droicte AB) & opening problems"},
+    "0011": {"kind": "body", "printed_page": "260", "unit": "essay_coniques_1640/essay-coniques", "notes": "Closing constructive problems, modesty appeal, and colophon: A Paris, M. DC. XL."}
+  },
+  "collections": [
     {
-      "id": "essay_coniques",
-      "title": "Essay pour les Coniques (1640)",
+      "path": "",
+      "layout": "book",
+      "type": "book",
+      "navigation": "header",
       "order": 1,
-      "files": {
-        "en": "essay-coniques-en.rst",
-        "fr": "essay-coniques-fr.rst",
-        "summary": "essay-coniques-summary.rst",
-        "notes": "essay-coniques-notes.rst"
-      }
+      "nav_title": "Essay on Conics",
+      "breadcrumb_title": "Essay on Conics",
+      "title": "Essay on Conics",
+      "book_title": "Essay on Conics",
+      "book_subtitle": "Essay pour les Coniques — Blaise Pascal (Paris, February 1640)",
+      "author": "Blaise Pascal",
+      "publisher": "Single-sheet folio broadside (Paris, February 1640)",
+      "location": "Paris",
+      "year": 1640,
+      "tracks": "English: index | French: title-fr | Summary: summary",
+      "folios": "0001, 0002",
+      "kicker": "Paris Broadside · February 1640 · 11 Folios · 3 Original 1640 Woodcut Vectors · 5 Synchronized Tracks",
+      "description": "Blaise Pascal's complete February 1640 Paris broadside Essay pour les Coniques — uniting the BnF photographic facsimile, collated diplomatic French text, fresh GEOMETOR semantic English translation, Clarke (1929) companion, and all three calibrated 1640 figures.",
+      "excerpt": "Blaise Pascal's complete February 1640 Paris broadside unveiling the Mystic Hexagram theorem for any conic section, compound-ratio projective invariants, Desargues's involution theorem, and the conjugate-diameter law, accompanied by calibrated interactive reconstructions of all three original 1640 figures.",
+      "card_image": "essay_coniques_1640/essay-coniques/0002.g1.svg",
+      "media_style": "vector",
+      "anchors": ["essay-coniques-1640-index", "essay_coniques_1640-index"],
+      "rubric": "*Essay pour les Coniques* — :person:`Blaise Pascal <pascal>` (Paris, February 1640, *Par B. P.*)",
+      "title_page_lines": [
+        "**Author:** :person:`Blaise Pascal <pascal>` (1623–1662)",
+        "**First Edition (Paris, February 1640):** Single-sheet folio broadside (*placard*) bearing three engraved figures — *ESSAY POUR LES CONIQUES. Par B. P. A Paris, M. DC. XL.*",
+        "**Archival Witness:** 11 scans (``0001``–``0011``) from Internet Archive ``uvresdeblaisepas00pasc`` (BnF 1640 photographic broadside facsimile + Brunschvicg & Boutroux, *Œuvres*, Tome I, 2\\ :sup:`e` éd., 1923, pp. 252–260).",
+        "**Synchronized 5-Track Codex:** *English (GEOMETOR Semantic) · French (1640 Collated) · Clarke (1929 Companion) · Summary · Notes*, paired with exact symbolic projective geometry in :mod:`geometor.pascal`."
+      ],
+      "epigraph": {
+        "quotes": [
+          "« Nous avons plusieurs autres Problemes & Theoremes, & plusieurs consequences des precedens ; mais la deffiance que j'ay de mon peu d'experience & de capacité ne me permet pas d'en avancer davantage avant qu'il ait passé à l'examen des habiles gens... »",
+          "“We have several other Problems and Theorems, and several consequences of the preceding; yet the distrust I have of my slight experience and capacity does not permit me to advance further before this has passed the examination of able men...”"
+        ],
+        "attribution": ":person:`Blaise Pascal <pascal>`, :cite:`*Essay pour les Coniques* <pascal:1640>` (Paris, February 1640, folio ``0011``)"
+      },
+      "separator_before_collection": true,
+      "collection_heading": "Treatise & 1640 Broadside",
+      "collection": {"sort": "order"},
+      "extra_blocks": [
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-fr\n   summary"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit": "essay-coniques",
+      "order": 1,
+      "canonical_id": "Essay (1640)",
+      "breadcrumb_title": "Essay on Conics",
+      "title_en": "Essay on Conics",
+      "title_fr": "Essay pour les Coniques (1640)",
+      "pages": "252–260",
+      "folios": ["0003", "0004", "0005", "0006", "0007", "0008", "0009", "0010", "0011"],
+      "figures": ["0002.g1.svg", "0002.g2.svg", "0002.g3.svg"],
+      "card_image": "0002.g1.svg",
+      "media_style": "vector",
+      "has_clarke": true,
+      "anchors_fr": ["essay-coniques-fr"],
+      "excerpt": "Complete direct translation of Blaise Pascal's 1640 Paris broadside Essay pour les Coniques, recovering Definitions I–III, Lemmas I–III (the Mystic Hexagram), all four middle compound-ratio and Desargues involution theorems, the conjugate-diameter law, and three closing problems."
+    },
+    {
+      "unit": "broadside",
+      "order": 2,
+      "canonical_id": "1640 Broadside",
+      "breadcrumb_title": "1640 Broadside",
+      "title_en": "The February 1640 Paris Broadside",
+      "title_fr": "Placard original de Paris (février 1640)",
+      "pages": "1640 Broadside",
+      "folios": ["0002"],
+      "figures": ["0002.g1.svg", "0002.g2.svg", "0002.g3.svg"],
+      "archival_plates": ["0002.g0.png"],
+      "card_image": "0002.g0.png",
+      "media_style": "dark-plate",
+      "has_clarke": false,
+      "anchors_fr": ["essay-coniques-broadside-fr"],
+      "excerpt": "Full inverted archival photographic facsimile of Blaise Pascal's original February 1640 Paris broadside paired with calibrated interactive five-layer vector reconstructions of all three 1640 engraved figures."
     }
   ]
 }

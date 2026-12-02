@@ -1,0 +1,16 @@
+:folio: 0007
+:page: 256
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0007 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 256 (Internet Archive leaf n310, ``2102 × 3739`` px).
+* **Running Header**: ``256`` (top left), ``OEUVRES`` (centered, unligatured ``OE`` on this page).
+* **Collation vs. 1640 Broadside (`0002.png`)**:
+  * Greek lowercase ``γ`` (``Cγ``, ``Aγ``) and ``ψ`` (``P, K, R, ψ``) appear identically in both the 1640 broadside and Brunschvicg p. 256.
+  * On ``0002.png``, ``partant`` is lowercase following a comma (``CE, CD, partant si par les poincts E, D,``); Brunschvicg begins a new sentence ``. Partant, si par les points E, D``.
+  * Notice the critical correction bridging p. 256 → p. 257: the final segment pair ``EF, FG`` (p. 256 ``EF,`` + p. 257 ``FG,``) corrects the 1640 broadside's printer error ``EF, FC``.
+* **Footnote Region**: The lower half of p. 256 carries the continuation of Brunschvicg's footnote 3 from p. 255 (displaying the Pappus cross-ratio reduction, Menelaus / Ptolemy transversal identity, and Carnot conic-triangle identity), consolidated under ``[#f0006-3]`` on Folio ``0006``.
+* **Continuity**: Sentence breaks mid-clause at ``des droictes EF,`` → continues directly on Folio ``0008`` (p. 257) with ``FG, au rectangle des droictes EC, Cγ...``.

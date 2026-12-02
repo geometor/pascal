@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "codex": "geometor-pascal",
+    "treatise": {
+      "essay_coniques_1640": {
+        "title": "Essay pour les Coniques (Paris, 1640)",
+        "archive": "Internet Archive: uvresdeblaisepas00pasc",
+        "base_url": "https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios"
+      }
+    }
+  },
+  "folios": {
+    "0001": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0001.png",
+    "essay_coniques_1640:0001": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0001.png",
+    "0002": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0002.png",
+    "essay_coniques_1640:0002": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0002.png",
+    "0003": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0003.png",
+    "essay_coniques_1640:0003": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0003.png",
+    "0004": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0004.png",
+    "essay_coniques_1640:0004": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0004.png",
+    "0005": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0005.png",
+    "essay_coniques_1640:0005": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0005.png",
+    "0006": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0006.png",
+    "essay_coniques_1640:0006": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0006.png",
+    "0007": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0007.png",
+    "essay_coniques_1640:0007": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0007.png",
+    "0008": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0008.png",
+    "essay_coniques_1640:0008": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0008.png",
+    "0009": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0009.png",
+    "essay_coniques_1640:0009": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0009.png",
+    "0010": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0010.png",
+    "essay_coniques_1640:0010": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0010.png",
+    "0011": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0011.png",
+    "essay_coniques_1640:0011": "https://raw.githubusercontent.com/geometor/pascal/main/resources/essay_coniques_1640/folios/0011.png"
+  }
+}

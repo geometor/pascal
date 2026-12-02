@@ -1,0 +1,25 @@
+:folio: 0004
+:page: 253
+:unit: essay_coniques_1640/essay-coniques
+:section: essay-coniques
+:title: Essay pour les Coniques
+:language: fr
+
+un Angle, ou l'Elipse, ou l'Hyperbole, ou la Parabole\ [#f0004-1]_.
+
+Definition III.
+---------------
+
+Par le mot de droicte mis seul, nous entendons ligne droicte.
+
+Lemme I.
+--------
+
+.. picture:: 0002.g1.svg
+   :alt: Figure 1 of Pascal's 1640 Essay pour les Coniques showing conic PKV and lines from M and S
+   :caption: Fig. I. — Configuration originale du placard de 1640 (Lemmes I & III, rapports composés et théorème d'involution de Desargues).
+
+Si dans le plan :g:`M <0002.g1:M>`, :g:`S <0002.g1:S>`, :g:`Q <0002.g1:Q>` du point :g:`M <0002.g1:M>` partent les deux droites :g:`MK <0002.g1:[ A M ]>`, :g:`MV <0002.g1:[ V M ]>`, & du point :g:`S <0002.g1:S>` partent les deux droites :g:`SK <0002.g1:[ K S ]>`, :g:`SV <0002.g1:[ A S ]>` ; & que :g:`K <0002.g1:K>` soit le concours des droites :g:`MK <0002.g1:[ A M ]>`, :g:`SK <0002.g1:[ K S ]>`, & :g:`V <0002.g1:V>` le concours des droites :g:`MV <0002.g1:[ V M ]>`, :g:`SV <0002.g1:[ A S ]>`, & :g:`A <0002.g1:A>` le concours des droites :g:`MA <0002.g1:[ A M ]>`, :g:`SA <0002.g1:[ A S ]>`, & :g:`μ <0002.g1:mu>` le concours des droites :g:`MV <0002.g1:[ V M ]>`, :g:`SK <0002.g1:[ K S ]>`, & que par deux des quatre points :g:`A <0002.g1:A>`, :g:`K <0002.g1:K>`, :g:`μ <0002.g1:mu>`, :g:`V <0002.g1:V>` qui ne soient point en mesme droite avec les points :g:`M <0002.g1:M>`, :g:`S <0002.g1:S>`, comme par les points :g:`K <0002.g1:K>`, :g:`V <0002.g1:V>`, passe la circonférence d'un :g:`cercle <0002.g1:( P K V )>` coupante les droites :g:`MV <0002.g1:[ V M ]>`, :g:`MP <0002.g1:[ A M ]>`, :g:`SV <0002.g1:[ A S ]>`, :g:`SK <0002.g1:[ K S ]>`, ès points :g:`O <0002.g1:O>`, :g:`P <0002.g1:P>`, :g:`Q <0002.g1:Q>`, :g:`N <0002.g1:N>` : je dis que les droites :g:`MS <0002.g1:[ M S ]>`, :g:`NO <0002.g1:[ N O ]>`, :g:`PQ <0002.g1:[ P Q ]>`, sont de mesme ordre\ [#f0004-2]_.
+
+.. [#f0004-1] Ces considérations sont développées dans le fragment du traité complet des coniques de Pascal qui nous a été conservé sous le titre : *Generatio Conisectionum* (*Vide infra*, t. II, pp. 234 et sqq.).
+.. [#f0004-2] Ce lemme est le théorème classique de Pascal, relatif à l'hexagone inscrit dans une section conique. Il exprime que les points de concours des côtés opposés d'un tel hexagone sont trois points en ligne droite. Dans le traité complet des coniques qu'il a laissé inachevé, Pascal donnait à l'hexagone inscrit le nom d'*hexagramme mystique*. « Il (Pascal) explique, — dit Leibniz, résumant le contenu des papiers que lui avait envoyés Perier, — les proprietez remarquables d'une certaine figure composée de six lignes droites, qu'il appelle *Hexagramme Mystique*, et il fait voir, par les moyens des projections, que tout Hexagramme Mystique convient à une section conique, et que toute section conique donne une Hexagramme Mystique » (*Vide infra*, t. II, p. 231). Quelle était au juste la définition de l'Hexagramme Mystique ? Nous l'ignorons : mais cette définition équivalait à dire que les points de concours des côtés opposés étaient en ligne droite. On trouvera plus loin une figure conservée par Leibniz, qui représente l'*Hexagramme Mystique* de Pascal.

@@ -1,0 +1,21 @@
+:folio: 0005
+:page: 254
+:unit: essay_coniques_1640/essay-coniques
+:section: essay-coniques
+:title: Essay pour les Coniques
+:language: fr
+
+Lemme II.
+---------
+
+Si par la mesme droite passent plusieurs plans, qui soient coupez par un autre plan, toutes les lignes des sections de ces plans sont de mesme ordre avec la droite par laquelle passent lesdits plans\ [#f0005-1]_.
+
+Lemme III.
+----------
+
+Ces deux Lemmes posez, & quelques faciles conséquences d'iceux, nous demonstrerons que les mesmes choses estant posées qu'au premier Lemme, si par les points :g:`K <0002.g1:K>`, :g:`V <0002.g1:V>` passe une quelconque :g:`section de Cone <0002.g1:( P K V )>` qui coupe les droites :g:`MK <0002.g1:[ A M ]>`, :g:`MV <0002.g1:[ V M ]>`, :g:`SK <0002.g1:[ K S ]>`, :g:`SV <0002.g1:[ A S ]>` ès points :g:`P <0002.g1:P>`, :g:`O <0002.g1:O>`, :g:`N <0002.g1:N>`, :g:`Q <0002.g1:Q>`, les droites :g:`MS <0002.g1:[ M S ]>`, :g:`NO <0002.g1:[ N O ]>`, :g:`PQ <0002.g1:[ P Q ]>` seront de mesme ordre. Cela sera un troisieme Lemme\ [#f0005-2]_.
+
+En suitte de ces trois lemmes & de quelques consequences d'iceux, nous donnerons des Elemens coniques complets, à sçavoir toutes les proprietez des diametres & costez droits, des tangentes, &c.,
+
+.. [#f0005-1] Cf. le *Brouillon project* de Desargues (*Œuv. de Desargues*, I, p. 105).
+.. [#f0005-2] Suivant la méthode de Desargues, Pascal étudie les propriétés des sections coniques en considérant ces dernières comme les projections d'un cercle.
