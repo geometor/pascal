@@ -1,0 +1,17 @@
+:folio: 0006
+:page: 255
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0006 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 255 (Internet Archive leaf n309, ``2102 × 3739`` px).
+* **Running Header**: ``ESSAY POUR LES CONIQUES`` (centered), ``255`` (top right).
+* **Marginal Callouts**: Two ``Fig. I.`` callouts in the right margin (beside ``Quoy faisant...`` and beside ``Nous demonstrerons aussi...``), matching the left-margin ``Fig. I.`` callouts on the 1640 broadside ``0002.png``.
+* **Collation vs. 1640 Broadside (`0002.png`)**:
+  * Brunschvicg prints ``d'une maniere plvs universelle`` (misplacing ``v`` into ``plus``); the 1640 broadside ``0002.png`` prints ``d'vne maniere plus vniuerselle``, so ``0006.rst`` prints ``plus universelle``.
+  * Brunschvicg prints ``aux poincts P, K, Q. V;`` (period after ``Q``); ``0002.png`` prints ``aux poincts PK, QV,``. Regularized cleanly to ``P, K, Q, V ;``.
+  * ``0002.png`` uses ampersand ``&`` throughout (``& de la droicte AS``, ``& de la droicte AT``), where Brunschvicg expands ``et`` twice in this paragraph.
+* **Footnote Continuity**: Brunschvicg's footnote 3 begins at the bottom of p. 255 and continues across the bottom of p. 256 (``0007.png``). To keep Docutils footnote definitions self-contained per folio without orphan continuations, the complete mathematical apparatus of footnote 3 is anchored cleanly on ``0006.rst`` and cross-referenced on ``0007.notes.rst``.
+* **Continuity**: Paragraph opens with ``Nous demonstrerons aussi que s'il y a trois`` and continues directly at the top of Folio ``0007`` (p. 256) with ``droictes DE, DG, DH...``.

@@ -1,0 +1,19 @@
+:folio: 0008
+:page: 257
+:unit: essay_coniques_1640/essay-coniques
+:section: essay-coniques
+:title: Essay pour les Coniques
+:language: fr
+:signature: I — 17
+
+:g:`FG <0002.g1:/ F G />`, au rectangle des droictes :g:`EC <0002.g1:/ E C />`, :g:`Cγ <0002.g1:/ C gamma />`, & de la droicte :g:`γA <0002.g1:/ A gamma />` à la droicte :g:`AG <0002.g1:/ A G />`, sera la mesme que la composée des raisons du rectangle des droictes :g:`FK <0002.g1:/ F K />`, :g:`FP <0002.g1:/ F P />`, au rectangle des droictes :g:`CR <0002.g1:/ C R />`, :g:`Cψ <0002.g1:/ C psi />`, & du rectangle des droictes :g:`AR <0002.g1:/ A R />`, :g:`Aψ <0002.g1:/ A psi />`, au rectangle des droictes :g:`AK <0002.g1:/ A K />`, :g:`AP <0002.g1:/ A P />`.
+
+.. picture:: 0002.g3.svg
+   :alt: Figure 3 of Pascal's 1640 Essay pour les Coniques showing four secant lines AC, AF, EH, EL intersecting a conic
+   :caption: Fig. III. — Quatre droites :g:`AC <0002.g3:[ A C ]>`, :g:`AF <0002.g3:[ A F ]>`, :g:`EH <0002.g3:[ E H ]>`, :g:`EL <0002.g3:[ E L ]>` formant le quadrilatère :g:`MNOP <0002.g3:< M N P O >>` et coupant la section en huit points.
+
+Nous demonstrerons aussi\ [#f0008-1]_ que si quatre droictes :g:`AC <0002.g3:[ A C ]>`, :g:`AF <0002.g3:[ A F ]>`, :g:`EH <0002.g3:[ E H ]>`, :g:`EL <0002.g3:[ E L ]>`, s'entrecoupent ès poincts :g:`N <0002.g3:N>`, :g:`P <0002.g3:P>`, :g:`M <0002.g3:M>`, :g:`O <0002.g3:O>`, & qu'une :g:`section de Cone <0002.g3:( B C F G K D )>` coupe lesdites droictes ès poincts :g:`C <0002.g3:C>`, :g:`B <0002.g3:B>`, :g:`F <0002.g3:F>`, :g:`D <0002.g3:D>`, :g:`H <0002.g3:H>`, :g:`G <0002.g3:G>`, :g:`L <0002.g3:L>`, :g:`K <0002.g3:K>`, la raison composée des raisons du rectangle de :g:`MC <0002.g3:/ M C />` en :g:`MB <0002.g3:/ M B />`, au rectangle des droictes :g:`PF <0002.g3:/ P F />`, :g:`PD <0002.g3:/ P D />`, & du rectangle des droictes :g:`AD <0002.g3:/ A D />`, :g:`AF <0002.g3:/ A F />`, au rectangle des droictes :g:`AB <0002.g3:/ A B />`, :g:`AC <0002.g3:/ A C />`, est la mesme que la raison composée des raisons du rectangle des droictes :g:`ML <0002.g3:/ M L />`, :g:`MK <0002.g3:/ M K />`, au rectangle des droictes :g:`PH <0002.g3:/ P H />`, :g:`PG <0002.g3:/ P G />`, & du rectangle des droictes :g:`EH <0002.g3:/ E H />`, :g:`EG <0002.g3:/ E G />`, au rectangle des droictes :g:`EK <0002.g3:/ E K />`, :g:`EL <0002.g3:/ E L />`.
+
+Nous demonstrerons aussi cette propriété, dont le premier inventeur est M\ :sup:`r` :person:`Desargues <desargues>`, Lyonnois, un des grands esprits de ce temps, & des plus versez aux Mathematiques, & entr'autres aux Coniques, dont les escripts sur cette matiere quoy qu'en petit nombre, en ont donné un ample tesmoignage à ceux qui en auront voulu recevoir l'intelligence ; & veux bien advoüer que je doibs le peu que j'ay trouvé sur cette matiere à ses escripts, & que j'ay
+
+.. [#f0008-1] Cette proposition est une généralisation de la précédente. Elle s'écrit : :math:`\frac{\mathrm{MC} \times \mathrm{MB}}{\mathrm{PF} \times \mathrm{PD}} \times \frac{\mathrm{AD} \times \mathrm{AF}}{\mathrm{AB} \times \mathrm{AC}} = \frac{\mathrm{ML} \times \mathrm{MK}}{\mathrm{PH} \times \mathrm{PG}} \times \frac{\mathrm{EH} \times \mathrm{EG}}{\mathrm{EK} \times \mathrm{EL}}`, et elle exprime la relation à laquelle satisfont les segments déterminés par une section conique sur les côtés du quadrilatère MNOP.

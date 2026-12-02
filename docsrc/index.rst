@@ -17,7 +17,7 @@ Books in This Collection
 
 .. card:: essay_coniques_1640/index
    :layout: hero
-   :highlights: English Text <essay_coniques_1640/essay-coniques/index>, Original 1640 French <essay_coniques_1640/essay-coniques/fr>, Symbolic Notes <essay_coniques_1640/essay-coniques/notes>
+   :highlights: Complete 1640 Text <essay_coniques_1640/essay-coniques/index>, 1640 Paris Broadside <essay_coniques_1640/broadside/index>, Original 1640 French <essay_coniques_1640/essay-coniques/fr>
 
 Key Features
 ------------
@@ -26,15 +26,15 @@ Key Features
 
    .. container:: home-feature-card
 
-      **The Mystic Hexagram (Lemma III)**
+      **The Complete 1640 Broadside**
 
-      Trace Pascal's 1640 broadside from projective *ordonnances de lignes* and Desargues's perspective framework to the collinearity of opposite-side intersections on any conic.
+      Read 100% of Pascal's February 1640 Paris placard—Definitions I–III, Lemmas I–III (the Mystic Hexagram), compound-ratio conic theorems, Desargues's involution theorem, and the conjugate-diameter law—anchored to all three calibrated 1640 woodcut vectors.
 
    .. container:: home-feature-card
 
-      **Four-Track Bilingual Scriptorium**
+      **Five-Track Archival Scriptorium**
 
-      Compare the Brunschvicg–Boutroux critical French text side-by-side with Frances Marguerite Clarke's English translation, executive summary, and historical commentary.
+      Compare the fresh GEOMETOR semantic English translation alongside the 1640 broadside-collated French text, Frances Marguerite Clarke's 1929 historical companion, analytical summary, and folio provenance notes.
 
    .. container:: home-feature-card
 

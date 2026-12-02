@@ -1,0 +1,17 @@
+:folio: 0009
+:page: 258
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0009 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 258 (Internet Archive leaf n312, ``2102 × 3739`` px).
+* **Running Header**: ``258`` (top left), ``OEUVRES`` (centered, unligatured ``OE``).
+* **Marginal Callouts on 1640 Broadside (`0002.png`)**: ``0002.png`` carries ``Fig. I.`` in the left margin beside the opening of the Desargues tribute (p. 257) and ``Fig. II.`` in the left margin beside the closing paragraph ``Nous demonstrerons aussi que, si dans le plan de...`` (Brunschvicg omits both marginal labels on pp. 257–258).
+* **Critical Collation (`y` / `Y` vs. `γ`, `r` vs. `R`, and `[des]`)**:
+  * On ``0002.png``, the 1640 woodcut ``Fig. 1`` labels the four quadrangle-side intersections along ray ``[ A R ]`` in italic lowercase ``x, y, z, δ`` (distinct from the Greek ``γ`` printed further left on ``[ D G ] ∩ [ A R ]``), and the 1640 broadside text prints ``és poincts x y Z δ`` followed by ``des droictes Z r, Z ψ, est au rectangle des droictes y r, γ ψ, ainsi le rectangle des droictes δ r, δ ψ, est au rectangle droictes x r, x ψ.`` (note the compositor confused italic ``y`` with Greek ``γ`` in ``γ ψ`` and omitted ``des`` before ``droictes x r, x ψ``).
+  * Brunschvicg p. 258 standardizes uppercase ``X, Y, Z, δ`` and ``R`` and supplies ``[des]`` in brackets, yet inadvertently prints Greek ``γR, γψ`` instead of ``YR, Yψ``. In ``0009.rst`` we print the mathematically consistent ``YR, Yψ`` wired to ``0002.g1:/ Y R /`` and ``0002.g1:/ Y psi /`` so the Desargues involution identity holds cleanly across all four sides of ``< K N O V >``.
+  * Both ``0002.png`` and Brunschvicg print ``l'abord de la section`` (flagged in footnote ``[#f0009-3]``; Bossut 1779 emended to *le bord*).
+  * ``0002.png`` prints ``les droicts KN, KO, VN, VO`` (missing *e* in ``droictes``); Brunschvicg restores ``les droictes``.
+* **Continuity**: Paragraph opens at bottom of p. 258 with ``Nous demonstrerons aussi que, si dans le plan de`` → continues directly on Folio ``0010`` (p. 259) with ``l'hyperbole ou de l'elipse...``.

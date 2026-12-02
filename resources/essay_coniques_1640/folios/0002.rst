@@ -1,0 +1,29 @@
+:folio: 0002
+:page: 1640 Broadside
+:unit: essay_coniques_1640/broadside
+:section: broadside
+:title: Essay pour les Coniques — Placard original (Paris, 1640)
+:language: fr
+
+ESSAY POUR LES CONIQUES. Par B. P. (1640)
+=========================================
+
+.. picture:: 0002.g0.png
+   :alt: Photographic facsimile of Blaise Pascal's February 1640 Paris Broadside Essay pour les Coniques
+   :caption: Fac-similé photographique du placard in-folio original *ESSAY POUR LES CONIQUES. Par B. P. — A PARIS, M. DC. XL.* (février 1640), inséré en regard de la page 252 du tome I des *Œuvres de Blaise Pascal* (Brunschvicg & Boutroux).
+   :class: archival-plate
+
+Figures originales du placard de 1640
+-------------------------------------
+
+.. picture:: 0002.g1.svg
+   :alt: Figure 1 of Pascal's 1640 Essay pour les Coniques showing conic PKV, rays from A, pencil from D, and inscribed quadrangle KNOV
+   :caption: **Fig. 1.** — Section de cône :g:`PKV <0002.g1:( P K V )>` avec faisceau issu de :g:`A <0002.g1:A>`, droites :g:`DE <0002.g1:[ D E ]>`, :g:`DG <0002.g1:[ D G ]>`, :g:`DH <0002.g1:[ D H ]>` issues de :g:`D <0002.g1:D>`, et quadrilatère inscrit :g:`KNOV <0002.g1:< K N O V >>` (Lemmes I & III, rapports composés et involution de Desargues).
+
+.. picture:: 0002.g2.svg
+   :alt: Figure 2 of Pascal's 1640 Essay pour les Coniques showing conic AGE with center C, diameter CA, tangent AB, and parallel DE
+   :caption: **Fig. 2.** — Section centrale :g:`AGE <0002.g2:( A G E )>` de centre :g:`C <0002.g2:C>`, tangente :g:`AB <0002.g2:[ A B ]>`, diamètre :g:`CA <0002.g2:[ A C ]>` et parallèle :g:`DE <0002.g2:[ L F ]>` (théorème des diamètres conjugués).
+
+.. picture:: 0002.g3.svg
+   :alt: Figure 3 of Pascal's 1640 Essay pour les Coniques showing four secant lines AC, AF, EH, EL intersecting a conic in eight points
+   :caption: **Fig. 3.** — Quatre droites :g:`AC <0002.g3:[ A C ]>`, :g:`AF <0002.g3:[ A F ]>`, :g:`EH <0002.g3:[ E H ]>`, :g:`EL <0002.g3:[ E L ]>` s'entrecoupant aux sommets du quadrilatère :g:`MNOP <0002.g3:< M N P O >>` et coupant la section aux huit points :g:`C <0002.g3:C>`, :g:`B <0002.g3:B>`, :g:`F <0002.g3:F>`, :g:`D <0002.g3:D>`, :g:`H <0002.g3:H>`, :g:`G <0002.g3:G>`, :g:`L <0002.g3:L>`, :g:`K <0002.g3:K>`.

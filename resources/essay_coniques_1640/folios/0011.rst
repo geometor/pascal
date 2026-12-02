@@ -1,0 +1,10 @@
+:folio: 0011
+:page: 260
+:unit: essay_coniques_1640/essay-coniques
+:section: essay-coniques
+:title: Essay pour les Coniques
+:language: fr
+
+tage advant qu'il ait passé à l'examen des habiles gens qui voudront nous obliger d'en prendre la peine : après quoy si l'on juge que la chose merite d'estre continuée, nous essayrons de la pousser jusques où Dieu nous donnera la force de la conduire.
+
+| **A Paris, M. DC. XL.**

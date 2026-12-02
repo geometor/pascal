@@ -1,0 +1,60 @@
+{
+  "folio": "0002",
+  "source": "0002.png",
+  "width": 2316,
+  "height": 3068,
+  "white_point": [227, 215, 179],
+  "graphics": [
+    {
+      "id": "0002.g0",
+      "file": "0002.g0.png",
+      "bbox": [12, 28, 2281, 3000],
+      "kind": "plate_sheet",
+      "type": "plate_sheet",
+      "publish_png": true,
+      "invert_png": true,
+      "svg": "",
+      "svg_file": "",
+      "caption": "Original Paris Broadside facsimile of Blaise Pascal's Essay pour les Coniques (Par B. P. — A Paris, M. DC. XL., February 1640), reproduced facing Tome I, p. 252 of Brunschvicg & Boutroux."
+    },
+    {
+      "id": "0002.g1",
+      "file": "0002.g1.png",
+      "bbox": [450, 38, 660, 326],
+      "kind": "diagram",
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "svg": "0002.g1.svg",
+      "svg_file": "0002.g1.svg",
+      "overlap_pct": 100.0,
+      "caption": "Figure 1 of Pascal's 1640 Essay pour les Coniques: conic section PKV with rays from A, pencil from D, quadrangle KNOV, Pascal's Lemmas I & III (Hexagrammum Mysticum), compound-ratio theorems, and Desargues's involution theorem."
+    },
+    {
+      "id": "0002.g2",
+      "file": "0002.g2.png",
+      "bbox": [462, 338, 430, 310],
+      "kind": "diagram",
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "svg": "0002.g2.svg",
+      "svg_file": "0002.g2.svg",
+      "overlap_pct": 99.25,
+      "caption": "Figure 2 of Pascal's 1640 Essay pour les Coniques: central conic AGE with center C, diameter CA, tangent AB, and parallel secant DE illustrating the conjugate-diameter square-sum/difference theorem."
+    },
+    {
+      "id": "0002.g3",
+      "file": "0002.g3.png",
+      "bbox": [1362, 180, 476, 448],
+      "kind": "diagram",
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "svg": "0002.g3.svg",
+      "svg_file": "0002.g3.svg",
+      "overlap_pct": 100.0,
+      "caption": "Figure 3 of Pascal's 1640 Essay pour les Coniques: four secant lines AC, AF, EH, EL intersecting at quadrilateral MNOP and cutting a conic at C, B, F, D, H, G, L, K."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+:folio: 0007
+:page: 256
+:unit: essay_coniques_1640/essay-coniques
+:section: essay-coniques
+:title: Essay pour les Coniques
+:language: fr
+
+droictes :g:`DE <0002.g1:[ D E ]>`, :g:`DG <0002.g1:[ D G ]>`, :g:`DH <0002.g1:[ D H ]>` que les droictes :g:`AP <0002.g1:[ A M ]>`, :g:`AR <0002.g1:[ A R ]>`, coupent aux poincts :g:`F <0002.g1:F>`, :g:`G <0002.g1:G>`, :g:`H <0002.g1:H>`, :g:`C <0002.g1:C>`, :g:`γ <0002.g1:gamma>`, :g:`B <0002.g1:B>`, & que dans la droicte :g:`DC <0002.g1:[ D E ]>` soit determiné le poinct :g:`E <0002.g1:E>`, la raison composée des raisons du rectangle :g:`EF <0002.g1:/ E F />` en :g:`FG <0002.g1:/ F G />` au rectangle de :g:`EC <0002.g1:/ E C />` en :g:`Cγ <0002.g1:/ C gamma />`, & de la droicte :g:`Aγ <0002.g1:/ A gamma />` à la droicte :g:`AG <0002.g1:/ A G />`, est la mesme que la composée des raisons du rectangle :g:`EF <0002.g1:/ E F />` en :g:`FH <0002.g1:/ F H />` au rectangle :g:`EC <0002.g1:/ E C />` en :g:`CB <0002.g1:/ C B />`, & de la droicte :g:`AB <0002.g1:/ A B />` à la droicte :g:`AH <0002.g1:/ A H />`. Et est aussi la mesme que la raison du rectangle des droictes :g:`FE <0002.g1:/ E F />`, :g:`FD <0002.g1:/ F D />`, au rectangle des droictes :g:`CE <0002.g1:/ E C />`, :g:`CD <0002.g1:/ C D />`. Partant, si par les points :g:`E <0002.g1:E>`, :g:`D <0002.g1:D>` passe une :g:`section de Cone <0002.g1:( P K V )>` qui coupe les droictes :g:`AH <0002.g1:[ A M ]>`, :g:`AB <0002.g1:[ A R ]>` ès points :g:`P <0002.g1:P>`, :g:`K <0002.g1:K>`, :g:`R <0002.g1:R>`, :g:`ψ <0002.g1:psi>`, la raison composée des raisons du rectangle des droictes :g:`EF <0002.g1:/ E F />`,

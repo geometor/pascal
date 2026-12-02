@@ -1,0 +1,18 @@
+:folio: 0009
+:page: 258
+:unit: essay_coniques_1640/essay-coniques
+:section: essay-coniques
+:title: Essay pour les Coniques
+:language: fr
+
+tasché d'imiter, autant qu'il m'a été possible, sa methode sur ce subjet, qu'il a traité sans se servir du triangle par l'axe\ [#f0009-1]_. Et traitant generalement de toutes les sections de Cone, la propriété merveilleuse dont est question est telle\ [#f0009-2]_. Si dans le plan MSQ y a une section de Cone :g:`PQV <0002.g1:( P K V )>`, dans le bord de laquelle ayant pris les quatre points :g:`K <0002.g1:K>`, :g:`N <0002.g1:N>`, :g:`O <0002.g1:O>`, :g:`V <0002.g1:V>`, sont menées les droictes :g:`KN <0002.g1:[ K S ]>`, :g:`KO <0002.g1:[ K T ]>`, :g:`VN <0002.g1:[ V L ]>`, :g:`VO <0002.g1:[ V M ]>`, de sorte que par un mesme des quatre poincts ne passent que deux droictes, & qu'une autre droicte\ [#f0009-3]_ coupe tant l'abord de la section aux poincts :g:`R <0002.g1:R>`, :g:`ψ <0002.g1:psi>` que les droictes :g:`KN <0002.g1:[ K S ]>`, :g:`KO <0002.g1:[ K T ]>`, :g:`VN <0002.g1:[ V L ]>`, :g:`VO <0002.g1:[ V M ]>` ès points :g:`X <0002.g1:X>`, :g:`Y <0002.g1:Y>`, :g:`Z <0002.g1:Z>`, :g:`δ <0002.g1:delta>` : je dis que comme le rectangle des droictes :g:`ZR <0002.g1:/ Z R />`, :g:`Zψ <0002.g1:/ Z psi />` est au rectangle des droictes :g:`YR <0002.g1:/ Y R />`, :g:`Yψ <0002.g1:/ Y psi />`, ainsi le rectangle des droictes :g:`δR <0002.g1:/ delta R />`, :g:`δψ <0002.g1:/ delta psi />` est au rectangle [des] droites :g:`XR <0002.g1:/ X R />`, :g:`Xψ <0002.g1:/ X psi />`.
+
+.. picture:: 0002.g2.svg
+   :alt: Figure 2 of Pascal's 1640 Essay pour les Coniques showing conic AGE with center C, tangent AB, and parallel secant DE
+   :caption: Fig. II. — Section centrale :g:`AGE <0002.g2:( A G E )>` de centre :g:`C <0002.g2:C>`, tangente :g:`AB <0002.g2:[ A B ]>`, diamètre :g:`CA <0002.g2:[ A C ]>` et parallèle :g:`DE <0002.g2:[ L F ]>`.
+
+Nous demonstrerons aussi que, si dans le plan de
+
+.. [#f0009-1] Sur le *triangle par l'axe* (le plan mené par l'axe d'un cône oblique perpendiculairement à la base circulaire, suivant la méthode d'Apollonius), cf. Chasles, *Aperçu historique*, 2\ :sup:`e` éd., p. 18. Desargues et Pascal coupent au contraire le cône générateur par un plan quelconque.
+.. [#f0009-2] La proposition que Pascal énonce d'après Desargues est le théorème de Desargues, en vertu duquel les points d'intersection d'une transversale avec une section conique et les quatre côtés d'un quadrilatère inscrit sont six points en involution.
+.. [#f0009-3] Bossut imprime *le bord* ; *abord* est peut-être une faute d'impression (voir *infra*, t. XI, p. 347). Note : la ligne transversale correspond à la droite :g:`AR <0002.g1:[ A R ]>` de la Fig. I.

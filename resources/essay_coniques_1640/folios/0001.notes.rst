@@ -1,0 +1,15 @@
+:folio: 0001
+:page: Title
+:unit: title-fr
+:language: en
+
+Folio 0001 — Visual Audit & Collation Notes
+===========================================
+
+* **Witness**: Title page of *Œuvres de Blaise Pascal, publiées suivant l'ordre chronologique avec documents complémentaires, introductions et notes, par Léon Brunschvicg et Pierre Boutroux*, Tome I (*Biographies · Pascal jusqu'à son arrivée à Paris (1647)*), *Deuxième édition*, Paris: Librairie Hachette, Boulevard Saint-Germain, 79, **1923** (reprint of the 1908 Grands Écrivains de la France first edition).
+* **Internet Archive Source**: ``uvresdeblaisepas00pasc`` (leaf n15), ``2247 × 3957`` px.
+* **Typography & Provenance Marks**:
+  * Printed in two colors: red rubrication for ``BLAISE PASCAL``, ``LÉON BRUNSCHVICG ET PIERRE BOUTROUX``, and ``LIBRAIRIE HACHETTE``; black ink for remaining lines.
+  * Note unaccented uppercase ``JUSQU'A`` and ``ARRIVÉE A PARIS`` preserved faithfully as printed.
+  * Light cataloger's pencil diagonal marks beneath ``ŒUVRES`` and ``PASCAL``; embossed circular ownership seal over imprint reading ``UNIVERSITY OF CONNECTICUT / LIBRARY``.
+* **Editorial Note**: Although the Grands Écrivains de la France first edition of Tome I appeared in 1908, this scanned exemplar is explicitly the 1923 *Deuxième édition* retaining identical pagination (pp. 252–260) and the fold-out 1640 broadside facsimile facing p. 252.

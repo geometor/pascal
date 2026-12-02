@@ -1,0 +1,17 @@
+:folio: 0004
+:page: 253
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0004 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 253 (Internet Archive leaf n307, ``2102 × 3739`` px).
+* **Running Header**: ``ESSAY POUR LES CONIQUES`` (centered), ``253`` (top right).
+* **Marginal Callout**: ``Fig. I.`` in right margin beside ``Lemme I.`` (``Figure. I.`` in left margin on the 1640 broadside ``0002.png``).
+* **Critical Collation vs. 1640 Broadside (`0002.png`)**:
+  * **Restored 1640 Reading (``O, P, Q, N``)**: Brunschvicg p. 253 misprints ``ès points O, P, O, N :`` (repeating ``O``). Direct visual verification of the 1640 broadside (``0002.png``) confirms Pascal printed ``és points, O, P, Q, N,``, which we restore faithfully in ``0004.rst``.
+  * Both ``0002.png`` and Brunschvicg print ``MV, MP, SV, SK`` (where ``MP`` denotes the line ``MK`` carrying point ``P``) and ``MA, SA`` (where ``MA = MK`` and ``SA = SV`` meet at ``A``).
+  * ``0002.png`` prints heading ``LEMM. I.`` and spells ``droictes`` in ``des droictes MA, SA`` and ``des droictes MV, SK``, whereas Brunschvicg standardizes ``droites`` throughout Lemma I.
+* **Footnote Continuity**: Brunschvicg's footnote 2 begins at the foot of p. 253 and carries over onto the foot of p. 254 (``0005.png``). To preserve valid self-contained footnote markup across folio assembly, the full text of footnote 2 is closed on ``0004.rst`` and noted as carrying over on ``0005.notes.rst``.
+* **Interactive Wiring**: Every point and line of Lemma I is wired via ``:g:`` directly to exact ``data-id`` elements in ``0002.g1.svg`` (including the invisible highlightable chords ``[ N O ]`` and ``[ P Q ]`` and auxiliary intersection ``mu`` at ``[ V M ] ∩ [ K S ]``).

@@ -9,7 +9,8 @@ the French mathematician and philosopher whose 1640 broadside Essay pour les Con
 - **Organization**: `geometor` (`GEOMETOR`)
 - **Package**: `geometor.pascal` (`src/geometor/pascal/`)
 - **Archetype**: `codex`
-- **Work**: *Essay pour les Coniques* — Blaise Pascal
+- **Work**: *Essay pour les Coniques* (Paris, February 1640) — Blaise Pascal
+- **Archival Edition**: `resources/essay_coniques_1640/` (`11` canonical 1640/1923 scans `0001`–`0011`, inverted broadside facsimile `0002.g0.png`, `3` calibrated 1640 `.euclid-graphic` SVGs `0002.g1..g3.svg`, 5 synchronized tracks assembled via `src/geometor/pascal/assemble.py` & `publish assemble`)
 
 ---
 

@@ -1,18 +1,17 @@
 :type: book_title
 :layout: book
+:language: fr
 :title: Essay pour les Coniques
 :book_title: Essay pour les Coniques
 :book_subtitle: Par B. P. — A Paris, M. DC. XL.
 :author: Blaise Pascal
-:toc_label: Table des matières
-:persons_label: Index des personnes
-:bibliography_label: Bibliographie
-:glossary_label: Glossaire
-:tracks: English: index | French: title-fr
+:folios: 0001, 0002
+:page: Title, 1640 Broadside
+:tracks: English: index | French: title-fr | Summary: summary
+:excerpt: Titre original du placard parisien de février 1640 (Essay pour les Coniques, Par B. P.) et témoin critique Brunschvicg & Boutroux (1923).
 
 .. _essay-coniques-1640-title-fr:
 
-=======================
 Essay pour les Coniques
 =======================
 
@@ -20,21 +19,11 @@ Essay pour les Coniques
 
 .. container:: title-page
 
-   | **Auteur :** :person:`Blaise Pascal <pascal>` (1623–1662)
-   | **Imprimeur / Format :** Placard in-folio, Paris, février 1640
-   | **Texte critique :** Léon Brunschvicg & Pierre Boutroux (*Œuvres de Blaise Pascal*, 1908/1923)
-   | **Modèles symboliques :** GEOMETOR (arithmétique projective exacte sur :math:`\mathbb{Q}` et :math:`\mathbb{Q}(\phi)`)
-
-----
-
-Table des matières
-------------------
-
-* **Essay pour les Coniques** *(1640)* — :doc:`French <essay-coniques/fr>` · :doc:`English <essay-coniques/index>` · :doc:`Summary <essay-coniques/summary>` · :doc:`Notes <essay-coniques/notes>`
-
-Apparat critique
-----------------
-
-* :doc:`/people/index`
-* :doc:`/bibliography/index`
-* :doc:`/glossary`
+   | **ESSAY POUR LES CONIQUES.**
+   | *Par B. P.*
+   | *A PARIS, M. DC. XL.*
+   |
+   | **ŒUVRES DE BLAISE PASCAL**
+   | *publiées suivant l'ordre chronologique par*
+   | **LÉON BRUNSCHVICG** et **PIERRE BOUTROUX**
+   | Tome I (Deuxième édition, Paris, Librairie Hachette, 1923, pp. 252–260)

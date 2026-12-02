@@ -1,0 +1,17 @@
+:folio: 0003
+:page: 252
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0003 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 252 (unnumbered opening page of the text in Brunschvicg & Boutroux Tome I; Internet Archive leaf n302, ``2102 × 3739`` px).
+* **Running Header**: None (drop-head title ``ESSAY POUR LES CONIQUES``).
+* **Collation vs. 1640 Broadside (`0002.png`)**:
+  * ``0002.png`` prints ``ESSAY POUR LES CONIQUES.   Par B. P.`` and opens Definition I with a floral woodcut drop-cap ``Q`` (``QVAND``).
+  * In Definition I, ``0002.png`` prints ``parelles`` (a compositor's elision for ``paralleles``), silently regularized by Brunschvicg to ``paralleles``.
+  * In Definition II, Brunschvicg preserves Pascal's 1640 spelling ``Elipse`` (single *l*) and prints ``parellement`` (1640 broadside: ``paralellement``).
+  * Brunschvicg prints ``cercle`` lowercase at the foot of p. 252 whereas ``0002.png`` capitalizes ``Cercle``.
+* **Continuity**: Sentence breaks cleanly at ``ou`` → continues on Folio ``0004`` (p. 253) with ``un Angle, ou l'Elipse, ou l'Hyperbole, ou la Parabole``.
+* **Footnote**: Footnote 1 (``[#f0003-1]``) quotes Girard Desargues's *Brouillon Project* (ed. Poudra, *Œuvres de Desargues*, I, p. 104).

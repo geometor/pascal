@@ -1,0 +1,96 @@
+{
+  "edition": "essay_coniques_1640",
+  "archive": "Internet Archive: uvresdeblaisepas00pasc",
+  "work": "Essay pour les Coniques (Paris, 1640) — Brunschvicg & Boutroux Tome I (1908, pp. 252-260 + 1640 Broadside Facsimile)",
+  "source_url": "https://archive.org/details/uvresdeblaisepas00pasc",
+  "folios": [
+    {
+      "folio": "0001",
+      "ia_leaf": 15,
+      "printed_page": "Title",
+      "width": 2247,
+      "height": 3957,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n15/mode/1up"
+    },
+    {
+      "folio": "0002",
+      "ia_leaf": 305,
+      "printed_page": "1640 Broadside",
+      "width": 2316,
+      "height": 3068,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n305/mode/1up"
+    },
+    {
+      "folio": "0003",
+      "ia_leaf": 302,
+      "printed_page": "252",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n302/mode/1up"
+    },
+    {
+      "folio": "0004",
+      "ia_leaf": 307,
+      "printed_page": "253",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n307/mode/1up"
+    },
+    {
+      "folio": "0005",
+      "ia_leaf": 308,
+      "printed_page": "254",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n308/mode/1up"
+    },
+    {
+      "folio": "0006",
+      "ia_leaf": 309,
+      "printed_page": "255",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n309/mode/1up"
+    },
+    {
+      "folio": "0007",
+      "ia_leaf": 310,
+      "printed_page": "256",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n310/mode/1up"
+    },
+    {
+      "folio": "0008",
+      "ia_leaf": 311,
+      "printed_page": "257",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n311/mode/1up"
+    },
+    {
+      "folio": "0009",
+      "ia_leaf": 312,
+      "printed_page": "258",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n312/mode/1up"
+    },
+    {
+      "folio": "0010",
+      "ia_leaf": 313,
+      "printed_page": "259",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n313/mode/1up"
+    },
+    {
+      "folio": "0011",
+      "ia_leaf": 314,
+      "printed_page": "260",
+      "width": 2102,
+      "height": 3739,
+      "ia_page_url": "https://archive.org/details/uvresdeblaisepas00pasc/page/n314/mode/1up"
+    }
+  ]
+}

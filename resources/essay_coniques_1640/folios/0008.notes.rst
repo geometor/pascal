@@ -1,0 +1,20 @@
+:folio: 0008
+:page: 257
+:unit: essay_coniques_1640/essay-coniques
+:language: en
+
+Folio 0008 — Visual Audit & Collation Notes
+===========================================
+
+* **Printed Page**: p. 257 (Internet Archive leaf n311, ``2102 × 3739`` px).
+* **Running Header**: ``ESSAY POUR LES CONIQUES`` (centered), ``257`` (top right).
+* **Quire Signature**: ``I — 17`` at lower right.
+* **Marginal Callout Error in Brunschvicg**:
+  * Brunschvicg p. 257 prints ``Fig. II.`` in the right margin beside the four-line proposition (*Nous demonstrerons aussi que si quatre droictes AC, AF, EH, EL...*).
+  * Direct collation against the original 1640 broadside (``0002.png``) proves this is a **Brunschvicg printer's error**: the 1640 broadside clearly prints ``Fig. III.`` in the left margin, matching woodcut figure ``3`` (which carries the exact points ``A, B, C, D, E, F, G, H, K, L, M, N, O, P``). Accordingly, ``0008.rst`` embeds ``0002.g3.svg`` (``Fig. III.``).
+* **Collation vs. 1640 Broadside (`0002.png`)**:
+  * Line 1: Brunschvicg's ``FG`` corrects the 1640 broadside's printer error ``EF, FC`` (``F`` is on ``DE``, ``C`` is on ``DE``, whereas ``FG`` is the segment along ``AM``).
+  * Line 5: ``0002.png`` prints ``au rectangle de, droictes CR, Cψ`` (with comma instead of ``s``); Brunschvicg restores ``des droictes``.
+  * Line 10: Brunschvicg's ``C, B, F, D, H, G, L, K`` corrects the 1640 broadside's printer error ``C, B, E, D, H, G, L, K`` (since ``E`` is the external vertex of lines ``EL, EH`` while ``F`` lies on the conic along ``AF``).
+  * Line 25: ``0002.png`` prints ``tesmoignage`` with damaged initial *t* (appearing ``œsmoignage`` on the scan); Brunschvicg reads ``tesmoignage`` and prints ``M^r Desargues, Lyonnois`` (1640 broadside: ``M^r Desargues Lyonnois`` without comma).
+* **Continuity**: Sentence breaks at ``& que j'ay`` → continues directly on Folio ``0009`` (p. 258) with ``tasché d'imiter...``.
