@@ -1,0 +1,51 @@
+geometor.pascal.assemble
+========================
+
+.. py:module:: geometor.pascal.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Pascal's *Essay pour les Coniques* (1640).
+
+   Assembles 100% of ``docsrc/essay_coniques_1640/`` directly from
+   ``resources/essay_coniques_1640/`` on every ``publish assemble`` invocation:
+
+   - Book Root ``.. collection::`` container (``index.rst``) from
+     ``structure_map.json["collections"]``
+   - French archival title page (``title-fr.rst``) & treatise summary (``summary.rst``)
+   - Both codex units (``essay-coniques`` across 5 tracks: GEOMETOR semantic English,
+     1640 collated French compiled straight from ``folios/0003.rst``–``0011.rst``,
+     Clarke 1929 historical companion, Summary, and Notes with GitHub provenance tables;
+     plus ``broadside`` across 4 tracks featuring inverted ``0002.g0.png`` and all 3
+     calibrated 1640 ``.euclid-graphic`` vector figures ``0002.g1.svg``–``0002.g3.svg``).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.pascal.assemble.EDITION_SLUG
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.pascal.assemble.assemble_edition
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'essay_coniques_1640'
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True) -> dict[str, Any]
+
+   Assemble ``docsrc/essay_coniques_1640/`` from ``resources/essay_coniques_1640/``.
+
+

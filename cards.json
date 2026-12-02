@@ -18,7 +18,7 @@
       "title": "About",
       "url": "https://geometor.github.io/pascal/about/",
       "kicker": "GEOMETOR • pascal",
-      "description": "the French mathematician and philosopher whose 1640 broadside Essay pour les Coniques unveiled the Mystic Hexagram theorem for any conic section",
+      "description": "Primary Digital Scriptorium codex for Blaise Pascal’s Essay pour les Coniques (Paris, February 1640), assembled deterministically from 11 archival scans (the BnF photographic broadside facsimile plus Brunschvicg & Boutroux’s 1923 critical…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "About"
@@ -145,7 +145,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/pascal/changelog.html",
       "kicker": "GEOMETOR • pascal",
-      "description": "Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and rebuilt documentation.",
+      "description": "Complete February 1640 Paris Broadside Recovery & Archival Folio Edition: Ingested 11 canonical archival scans (0001–0011) from Internet Archive uvresdeblaisepas00pasc—including the full BnF photographic facsimile of Pascal’s original…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "changelog"
@@ -281,18 +281,128 @@
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "Demos"
     },
+    "essay_coniques_1640/broadside/fr": {
+      "id": "essay_coniques_1640/broadside/fr",
+      "docname": "essay_coniques_1640/broadside/fr",
+      "type": "fr",
+      "title": "Placard original de Paris (février 1640)",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/fr.html",
+      "kicker": "GEOMETOR • pascal",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/0002.g0_300w_031e2461.webp",
+      "image_alt": "Fac-similé photographique du placard parisien de février 1640 Essay pour les Coniques de Blaise Pascal",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "essay-coniques-broadside-fr"
+      ]
+    },
+    "essay_coniques_1640/broadside/index": {
+      "id": "essay_coniques_1640/broadside/index",
+      "docname": "essay_coniques_1640/broadside/index",
+      "type": "section",
+      "title": "The February 1640 Paris Broadside",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Full inverted archival photographic facsimile of Blaise Pascal’s original February 1640 Paris broadside paired with calibrated interactive five-layer vector reconstructions of all three 1640 engraved figures.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/0002.g0.png",
+      "image_alt": "Photographic facsimile of Blaise Pascal's February 1640 Paris broadside Essay pour les Coniques",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "essay-coniques-broadside-en"
+      ]
+    },
+    "essay_coniques_1640/broadside/notes": {
+      "id": "essay_coniques_1640/broadside/notes",
+      "docname": "essay_coniques_1640/broadside/notes",
+      "type": "notes",
+      "title": "Bibliographical & Collation Notes on the 1640 Placard",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/notes.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Exemplar: Photographic folding facsimile (2316 × 3068 px, Internet Archive uvresdeblaisepas00pasc, leaf n305, plate caption t. I, p. 252.) of the Bibliothèque nationale de France copy of Blaise Pascal’s ESSAY POUR LES CONIQUES. Par B. P.…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/0002.g0_300w_031e2461.webp",
+      "image_alt": "Photographic facsimile of Blaise Pascal's February 1640 Paris broadside Essay pour les Coniques",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "essay-coniques-broadside-notes"
+      ]
+    },
+    "essay_coniques_1640/broadside/summary": {
+      "id": "essay_coniques_1640/broadside/summary",
+      "docname": "essay_coniques_1640/broadside/summary",
+      "type": "summary",
+      "title": "Anatomy of the 1640 Paris Broadside & Its Figures",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/summary.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "In February 1640, sixteen-year-old Blaise Pascal condensed an entire research program in projective conic theory onto a single printed folio sheet (pascal:1640). Its visual economy is extraordinary: just three compact woodcut diagrams…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/0002.g0_300w_031e2461.webp",
+      "image_alt": "Photographic facsimile of Blaise Pascal's February 1640 Paris broadside Essay pour les Coniques",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "essay-coniques-broadside-summary"
+      ]
+    },
+    "essay_coniques_1640/essay-coniques/clarke": {
+      "id": "essay_coniques_1640/essay-coniques/clarke",
+      "docname": "essay_coniques_1640/essay-coniques/clarke",
+      "type": "translation",
+      "title": "Essay on Conics (Clarke, 1929 Companion)",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/clarke.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "When several straight lines meet at the same point, or are parallel to each other, all these lines are said to be of the same order or of the same ordonnance, and the totality of these lines is termed an order of lines, or an ordonnance…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/0002.g1.svg",
+      "image_alt": "Figure 1 of Pascal's 1640 Essay pour les Coniques",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "essay-coniques-clarke"
+      ]
+    },
     "essay_coniques_1640/essay-coniques/fr": {
       "id": "essay_coniques_1640/essay-coniques/fr",
       "docname": "essay_coniques_1640/essay-coniques/fr",
-      "type": "section",
-      "title": "Essay pour les Coniques (Texte Original)",
+      "type": "fr",
+      "title": "Essay pour les Coniques (1640)",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/fr.html",
       "kicker": "GEOMETOR • pascal",
-      "description": "Quand plusieurs lignes droites se rencontrent en un même point, ou sont entr’elles parallèles, toutes ces lignes sont dites de mesme ordre, ou de mesme ordonnance, & la totalité de ces lignes est appellée un ordre de lignes, ou une…",
+      "description": "Quand plusieurs lignes droictes concourent à mesme point, ou sont toutes paralleles entr’elles, toutes ces lignes sont dites de mesme ordre ou de mesme ordonnance, & la multitude de ces lignes est dite ordre de lignes, ou ordonnance de…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
-      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
-      "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/0002.g1.svg",
+      "image_alt": "Figure 1 of Pascal's 1640 Essay pour les Coniques showing conic PKV and lines from M and S",
       "facets": {
         "languages": [
           "English",
@@ -307,14 +417,15 @@
       "id": "essay_coniques_1640/essay-coniques/index",
       "docname": "essay_coniques_1640/essay-coniques/index",
       "type": "section",
-      "title": "Essay on Conics (English Translation)",
+      "title": "Essay on Conics",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/",
       "kicker": "GEOMETOR • pascal",
-      "description": "When several straight lines meet at the same point, or are parallel to each other, all these lines are said to be of the same order or of the same ordonnance, and the totality of these lines is termed an order of lines, or an ordonnance…",
+      "description": "When several straight lines concur at the same point, or are all parallel to one another, all these lines are said to be of the same order or of the same ordonnance, and the multitude of these lines is called an order of lines, or an…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
-      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
-      "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/0002.g1.svg",
+      "image_alt": "Figure 1 of Pascal's 1640 Essay pour les Coniques showing conic PKV, rays from A, pencil from D, and inscribed quadrangle KNOV",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -328,15 +439,15 @@
     "essay_coniques_1640/essay-coniques/notes": {
       "id": "essay_coniques_1640/essay-coniques/notes",
       "docname": "essay_coniques_1640/essay-coniques/notes",
-      "type": "section",
+      "type": "notes",
       "title": "Scholarly Notes & Historical Context",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/notes.html",
       "kicker": "GEOMETOR • pascal",
-      "description": "In February 1640, sixteen-year-old Blaise Pascal printed approximately fifty copies of a single large folio sheet titled ESSAY POUR LES CONIQUES. Par B. P. in Paris. Only two original exemplars are known to survive today: one preserved in…",
+      "description": "In February 1640, sixteen-year-old Blaise Pascal printed approximately fifty copies of a single large folio sheet titled ESSAY POUR LES CONIQUES. Par B. P. in Paris (pascal:1640). Only two original exemplars are known to survive today…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
-      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
-      "image_alt": "Pascal's Hexagrammum Mysticum (1640) on the Pythagorean Unit Circle",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/0002.g1.svg",
+      "image_alt": "Figure 1 of Pascal's 1640 Essay pour les Coniques showing conic PKV, rays from A, pencil from D, and inscribed quadrangle KNOV",
       "facets": {
         "languages": [
           "English",
@@ -350,11 +461,11 @@
     "essay_coniques_1640/essay-coniques/summary": {
       "id": "essay_coniques_1640/essay-coniques/summary",
       "docname": "essay_coniques_1640/essay-coniques/summary",
-      "type": "section",
+      "type": "summary",
       "title": "Mathematical Summary & Symbolic Architecture",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/summary.html",
       "kicker": "GEOMETOR • pascal",
-      "description": "Thirteen centuries after Pappus of Alexandria proved his Hexagon Lemma (Synagoge VII.139) for six points distributed along two straight lines a and b, sixteen-year-old Blaise Pascal published a single printed broadsheet in February…",
+      "description": "Thirteen centuries after Pappus of Alexandria proved his Hexagon Lemma (pappus:synagoge, VII.139) for six points distributed along two straight lines a and b, sixteen-year-old Blaise Pascal published a single printed broadsheet in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
@@ -375,14 +486,15 @@
       "type": "book",
       "title": "Essay on Conics",
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/",
-      "subtitle": "Essay pour les Coniques — Blaise Pascal (Paris, 1640)",
+      "subtitle": "Essay pour les Coniques — Blaise Pascal (Paris, February 1640)",
       "kicker": "GEOMETOR • pascal",
-      "hero_kicker": "Paris Broadside · February 1640 · 4 Synchronized Tracks · 4 Vector Plates",
-      "description": "Essay on Conics (Essay pour les Coniques) — The complete 1640 placard across English · French · Summary · Notes.",
+      "hero_kicker": "Paris Broadside · February 1640 · 11 Folios · 3 Original 1640 Woodcut Vectors · 5 Synchronized Tracks",
+      "description": "Blaise Pascal’s complete February 1640 Paris broadside Essay pour les Coniques — uniting the BnF photographic facsimile, collated diplomatic French text, fresh GEOMETOR semantic English translation, Clarke (1929) companion, and all three…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
-      "image": "https://geometor.github.io/pascal/_static/constructions/pascal_hexagrammum.svg",
+      "image": "https://geometor.github.io/pascal/essay_coniques_1640/essay-coniques/0002.g1.svg",
       "image_alt": "Essay on Conics",
+      "media_style": "vector",
       "facets": {
         "author": "Blaise Pascal",
         "year": "1640",
@@ -393,9 +505,33 @@
           "French"
         ]
       },
+      "bib": {
+        "publisher": "Single-sheet folio broadside (Paris, February 1640)"
+      },
       "labels": [
         "essay-coniques-1640-index",
         "essay_coniques_1640-index"
+      ]
+    },
+    "essay_coniques_1640/summary": {
+      "id": "essay_coniques_1640/summary",
+      "docname": "essay_coniques_1640/summary",
+      "type": "summary",
+      "title": "Essay on Conics (1640) — Codex Summary",
+      "url": "https://geometor.github.io/pascal/essay_coniques_1640/summary.html",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Published in February 1640 when Blaise Pascal was sixteen years old (pascal:1640), the Essay pour les Coniques is one of the most astonishing single-page documents in the history of mathematics. Printed as a single in-folio broadside…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "Essay on Conics (1640) — Codex Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "essay-coniques-1640-summary"
       ]
     },
     "essay_coniques_1640/title-fr": {
@@ -406,8 +542,8 @@
       "url": "https://geometor.github.io/pascal/essay_coniques_1640/title-fr.html",
       "subtitle": "Par B. P. — A Paris, M. DC. XL.",
       "kicker": "GEOMETOR • pascal",
-      "description": "Essay pour les Coniques (1640) — French · English · Summary · Notes",
-      "description_source": "fallback",
+      "description": "Titre original du placard parisien de février 1640 (Essay pour les Coniques, Par B. P.) et témoin critique Brunschvicg & Boutroux (1923).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "Essay pour les Coniques",
       "facets": {
@@ -507,6 +643,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image_alt": "geometor.pascal.app"
+    },
+    "modules/api/geometor/pascal/assemble/index": {
+      "id": "modules/api/geometor/pascal/assemble/index",
+      "docname": "modules/api/geometor/pascal/assemble/index",
+      "type": "article",
+      "title": "geometor.pascal.assemble",
+      "url": "https://geometor.github.io/pascal/modules/api/geometor/pascal/assemble/",
+      "kicker": "GEOMETOR • pascal",
+      "description": "Deterministic source-first Book Codex assembler for Pascal’s Essay pour les Coniques (1640).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
+      "image_alt": "geometor.pascal.assemble"
     },
     "modules/api/geometor/pascal/hexagrammum/index": {
       "id": "modules/api/geometor/pascal/hexagrammum/index",
@@ -853,12 +1001,18 @@
     "cite-pluecker-1830": "concordance/pluecker-1830",
     "cite-steiner-1832": "concordance/steiner-1832",
     "connect": "connect",
+    "essay-coniques-broadside-fr": "essay_coniques_1640/broadside/fr",
+    "essay-coniques-broadside-en": "essay_coniques_1640/broadside/index",
+    "essay-coniques-broadside-notes": "essay_coniques_1640/broadside/notes",
+    "essay-coniques-broadside-summary": "essay_coniques_1640/broadside/summary",
+    "essay-coniques-clarke": "essay_coniques_1640/essay-coniques/clarke",
     "essay-coniques-fr": "essay_coniques_1640/essay-coniques/fr",
     "essay-coniques-en": "essay_coniques_1640/essay-coniques/index",
     "essay-coniques-notes": "essay_coniques_1640/essay-coniques/notes",
     "essay-coniques-summary": "essay_coniques_1640/essay-coniques/summary",
     "essay-coniques-1640-index": "essay_coniques_1640/index",
     "essay_coniques_1640-index": "essay_coniques_1640/index",
+    "essay-coniques-1640-summary": "essay_coniques_1640/summary",
     "essay-coniques-1640-title-fr": "essay_coniques_1640/title-fr",
     "glossary": "glossary",
     "person-apollonius": "people/apollonius",

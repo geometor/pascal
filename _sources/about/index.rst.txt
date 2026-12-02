@@ -11,9 +11,7 @@ About
 About This Edition
 ------------------
 
-the French mathematician and philosopher whose 1640 broadside Essay pour les Coniques unveiled the Mystic Hexagram theorem for any conic section
-
-Primary Digital Scriptorium codex for *Essay pour les Coniques* (Blaise Pascal), structured under :ref:`essay_coniques_1640-index` with prosopographical and bibliographic apparatus in :ref:`persons` and :ref:`bibliography`.
+Primary Digital Scriptorium codex for Blaise Pascal's *Essay pour les Coniques* (Paris, February 1640), assembled deterministically from 11 archival scans (the BnF photographic broadside facsimile plus Brunschvicg & Boutroux's 1923 critical edition, pp. 252–260) with all three original 1640 diagrams calibrated as interactive ``.euclid-graphic`` vector SVGs, fresh GEOMETOR semantic translation, Clarke (1929) companion track, and exact symbolic projective geometry in :mod:`geometor.pascal`.
 
 
 The GEOMETOR Mission
