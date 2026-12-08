@@ -70,20 +70,6 @@ Ink-to-Vector Calibration Audit
 * ``0002.g2.svg`` (**Fig. 2**): ``430 × 310`` viewBox, **99.25%** stroke-to-ink overlap (``<= 2.5 px``; **99.92%** at ``<= 3.0 px``), 34 unique ``data-id`` elements (15 points, 1 conic, 8 lines, 10 segment overlays).
 * ``0002.g3.svg`` (**Fig. 3**): ``476 × 448`` viewBox, **100.00%** stroke-to-ink overlap (``<= 2.5 px``), 36 unique ``data-id`` elements (14 points, 1 conic, 4 lines, 16 segment overlays, 1 quadrilateral).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Blaise Pascal, *Essay pour les Coniques* (Paris: single-sheet folio broadside, February 1640; BnF exemplar facsimile and Brunschvicg & Boutroux critical edition, *Œuvres de Blaise Pascal*, Tome I, 2\ :sup:`e` éd., Paris: Hachette, 1923, pp. 252–260; Internet Archive ``uvresdeblaisepas00pasc``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 24 50
-
-   * - Folio
-     - Witness p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0002 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0002.png>`__
-     - 1640 Broadside
-     - ``0002.g0.png``; ``0002.g1.svg``, ``0002.g2.svg``, ``0002.g3.svg``
-     - Full photographic facsimile of the Feb. 1640 Paris placard (0002.g0.png + calibrated Figs. 1–3) (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0002.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0002.notes.rst>`__)
+   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pascal/tree/main/resources/essay_coniques_1640/folios>`_ · `Edit this unit <https://github.com/geometor/pascal/tree/main/docsrc/essay_coniques_1640/broadside>`_.

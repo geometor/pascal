@@ -64,52 +64,6 @@ Relation to Pappus of Alexandria
 
 The degenerate archetype of Pascal's theorem is :person:`Pappus of Alexandria's <pappus>` Hexagon Theorem (:cite:`pappus:synagoge`, VII.139, ca. 340 CE) for six points distributed three-and-three along two straight lines :math:`a` and :math:`b`. In projective geometry, a line-pair :math:`L_a(x, y) \cdot L_b(x, y) = 0` is a degenerate conic (explicitly included in Pascal's Definition II as *l'Angle rectiligne*). When a smooth conic degenerates into two lines, 54 of the 60 hexagram orderings collapse onto the carrier lines, leaving exactly Pappus's 6 lines and 2 Steiner Star points :math:`(S_+, S_-)`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Blaise Pascal, *Essay pour les Coniques* (Paris: single-sheet folio broadside, February 1640; BnF exemplar facsimile and Brunschvicg & Boutroux critical edition, *Œuvres de Blaise Pascal*, Tome I, 2\ :sup:`e` éd., Paris: Hachette, 1923, pp. 252–260; Internet Archive ``uvresdeblaisepas00pasc``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 24 50
-
-   * - Folio
-     - Witness p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0003 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0003.png>`__
-     - 252
-     - —
-     - ESSAY POUR LES CONIQUES; Définitions I–II (ordonnances de lignes, section de cône) (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0003.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0003.notes.rst>`__)
-   * - `0004 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0004.png>`__
-     - 253
-     - —
-     - Définition III, Lemme I (Hexagrammum Mysticum on circle, Fig. 1), Lemme II (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0004.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0004.notes.rst>`__)
-   * - `0005 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0005.png>`__
-     - 254
-     - —
-     - Lemme III (universal conic Mystic Hexagram, Fig. 1) & opening of Prop. 1 (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0005.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0005.notes.rst>`__)
-   * - `0006 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0006.png>`__
-     - 255
-     - —
-     - Prop. 1 (inscribed quadrangle cross-ratio invariance) & opening of Prop. 2 (Pappus/Menelaus/Carnot) (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0006.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0006.notes.rst>`__)
-   * - `0007 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0007.png>`__
-     - 256
-     - —
-     - Prop. 2 (three-part Pappus–Menelaus–Carnot compound-ratio theorem, Fig. 1) (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0007.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0007.notes.rst>`__)
-   * - `0008 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0008.png>`__
-     - 257
-     - —
-     - Prop. 3 (Four-line conic theorem, Fig. 3; broadside restores Fig. III vs Brunschvicg Fig. II) & tribute to Desargues (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0008.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0008.notes.rst>`__)
-   * - `0009 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0009.png>`__
-     - 258
-     - —
-     - Prop. 4 (Desargues's six-point involution theorem, Fig. 1; broadside restores YR, Yψ) (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0009.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0009.notes.rst>`__)
-   * - `0010 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0010.png>`__
-     - 259
-     - —
-     - Prop. 5 (conjugate-diameter square theorem, Fig. 2; broadside restores droicte AB) & opening problems (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0010.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0010.notes.rst>`__)
-   * - `0011 <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0011.png>`__
-     - 260
-     - —
-     - Closing constructive problems, modesty appeal, and colophon: A Paris, M. DC. XL. (`folio <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0011.rst>`__ · `notes <https://github.com/geometor/pascal/blob/main/resources/essay_coniques_1640/folios/0011.notes.rst>`__)
+   **Archival Provenance:** `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pascal/tree/main/resources/essay_coniques_1640/folios>`_ · `Edit this unit <https://github.com/geometor/pascal/tree/main/docsrc/essay_coniques_1640/essay-coniques>`_.
