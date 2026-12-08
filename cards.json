@@ -291,6 +291,12 @@
       "description_source": "empty",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/0002.g0_300w_031e2461.webp",
+      "image_thumb": "https://geometor.github.io/pascal/_thumbs/0002_g0_300w_031e2461_thumb_fbf3581dd9.webp",
+      "image_thumb_width": 228,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/pascal/_thumbs/0002_g0_300w_031e2461_hero_275c44e958.webp",
+      "image_hero_width": 228,
+      "image_hero_height": 300,
       "image_alt": "Fac-similé photographique du placard parisien de février 1640 Essay pour les Coniques de Blaise Pascal",
       "facets": {
         "languages": [
@@ -313,6 +319,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/0002.g0.png",
+      "image_thumb": "https://geometor.github.io/pascal/_thumbs/0002_g0_thumb_08a5a534ad.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 631,
+      "image_hero": "https://geometor.github.io/pascal/_thumbs/0002_g0_hero_6cb210ba73.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1263,
       "image_alt": "Photographic facsimile of Blaise Pascal's February 1640 Paris broadside Essay pour les Coniques",
       "media_style": "dark-plate",
       "facets": {
@@ -336,6 +348,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/0002.g0_300w_031e2461.webp",
+      "image_thumb": "https://geometor.github.io/pascal/_thumbs/0002_g0_300w_031e2461_thumb_fbf3581dd9.webp",
+      "image_thumb_width": 228,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/pascal/_thumbs/0002_g0_300w_031e2461_hero_275c44e958.webp",
+      "image_hero_width": 228,
+      "image_hero_height": 300,
       "image_alt": "Photographic facsimile of Blaise Pascal's February 1640 Paris broadside Essay pour les Coniques",
       "facets": {
         "languages": [
@@ -358,6 +376,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pascal/_static/medallion.svg",
       "image": "https://geometor.github.io/pascal/essay_coniques_1640/broadside/0002.g0_300w_031e2461.webp",
+      "image_thumb": "https://geometor.github.io/pascal/_thumbs/0002_g0_300w_031e2461_thumb_fbf3581dd9.webp",
+      "image_thumb_width": 228,
+      "image_thumb_height": 300,
+      "image_hero": "https://geometor.github.io/pascal/_thumbs/0002_g0_300w_031e2461_hero_275c44e958.webp",
+      "image_hero_width": 228,
+      "image_hero_height": 300,
       "image_alt": "Photographic facsimile of Blaise Pascal's February 1640 Paris broadside Essay pour les Coniques",
       "facets": {
         "languages": [
